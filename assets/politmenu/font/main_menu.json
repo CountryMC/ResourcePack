@@ -1,0 +1,47 @@
+{
+  "providers": [
+    {
+      "type": "space",
+      "advances": {
+        "": -8,
+        "": -177
+      }
+    },
+    {
+      "type": "bitmap",
+      "file": "politmenu:gui/main_menu.png",
+      "ascent": 89,
+      "height": 208,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "politmenu:gui/nav_money.png",
+      "ascent": 89,
+      "height": 208,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "politmenu:gui/nav_main.png",
+      "ascent": 89,
+      "height": 208,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "politmenu:gui/nav_mechanics.png",
+      "ascent": 89,
+      "height": 208,
+      "chars": [
+        ""
+      ]
+    }
+  ]
+}

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Main GUI"
+  short_description: "Build and refine the Minecraft main menu"
+  default_prompt: "Use $main-gui to create or update the Minecraft main menu while preserving its established design and integration."

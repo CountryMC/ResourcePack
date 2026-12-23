@@ -1,0 +1,38 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "minecraft:item/echo_shard"
+  },
+  "overrides": [
+    {
+      "predicate": {
+        "custom_model_data": 10001
+      },
+      "model": "politmenu:item/button_info"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 10002
+      },
+      "model": "politmenu:item/button_back"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 10003
+      },
+      "model": "minecraft:item/echo_shard"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 10004
+      },
+      "model": "politmenu:item/menu_hitbox"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 10005
+      },
+      "model": "minecraft:item/echo_shard"
+    }
+  ]
+}

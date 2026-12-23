@@ -1,0 +1,147 @@
+{
+  "rows": 6,
+  "font": "politmenu:main_menu",
+  "title": "",
+  "title_color": "white",
+  "slot_indexing": "zero_based",
+  "transparent_item": {
+    "material": "ECHO_SHARD",
+    "custom_model_data": 10004
+  },
+  "buttons": [
+    {
+      "id": "shop",
+      "label": "МАГАЗИН",
+      "slot": 1,
+      "size": [
+        3,
+        2
+      ],
+      "slots": [
+        0,
+        1,
+        2,
+        9,
+        10,
+        11
+      ]
+    },
+    {
+      "id": "donate",
+      "label": "ДОНАТ",
+      "slot": 3,
+      "size": [
+        3,
+        3
+      ],
+      "slots": [
+        3,
+        4,
+        5,
+        12,
+        13,
+        14,
+        21,
+        22,
+        23
+      ]
+    },
+    {
+      "id": "free",
+      "label": "ХАЛЯВА",
+      "slot": 6,
+      "size": [
+        3,
+        2
+      ],
+      "slots": [
+        6,
+        7,
+        8,
+        15,
+        16,
+        17
+      ]
+    },
+    {
+      "id": "media",
+      "label": "МЕДИА",
+      "slot": 18,
+      "size": [
+        3,
+        2
+      ],
+      "slots": [
+        18,
+        19,
+        20,
+        27,
+        28,
+        29
+      ]
+    },
+    {
+      "id": "profile",
+      "label": "ПРОФИЛЬ",
+      "slot": 24,
+      "size": [
+        3,
+        2
+      ],
+      "slots": [
+        24,
+        25,
+        26,
+        33,
+        34,
+        35
+      ]
+    },
+    {
+      "id": "teleport",
+      "label": "ТЕЛЕПОРТ",
+      "slot": 30,
+      "size": [
+        3,
+        1
+      ],
+      "slots": [
+        30,
+        31,
+        32
+      ]
+    }
+  ],
+  "navigation": [
+    {
+      "id": "money",
+      "label": "ДЕНЮЖКИ",
+      "slots": [
+        45,
+        46,
+        47
+      ],
+      "title": ""
+    },
+    {
+      "id": "main",
+      "label": "ОСНОВНОЕ",
+      "slots": [
+        48,
+        49,
+        50
+      ],
+      "title": ""
+    },
+    {
+      "id": "mechanics",
+      "label": "МЕХАНИКИ",
+      "slots": [
+        51,
+        52,
+        53
+      ],
+      "title": ""
+    }
+  ]
+}

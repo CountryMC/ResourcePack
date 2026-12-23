@@ -1,0 +1,125 @@
+# Current menu specification
+
+Use this baseline for the existing `politmenu` resource pack. Inspect the live
+files before changing it; these values are project conventions, not universal
+Minecraft UI requirements.
+
+## Source of truth
+
+- `tools/generate_main_menu.py`: letterforms, colors, motifs, icon extraction,
+  placement, generated textures, font providers, and slot manifest.
+- `tools/validate_menu.py`: source glyph limits and the current font metrics.
+- `build.py`: validates and packages the resource pack as `dist/test.zip`.
+- `assets/politmenu/textures/gui/menu_6.png`: existing hero artwork, title plaque,
+  and menu canvas. Other `menu_*.png` files are shared frames; preserve them.
+- `design/main-menu-icons.png`: illustrated object atlas.
+- `design/media-icons.png`: the unframed social-logo atlas.
+- `design/prompts.md`: image-generation prompts and source notes.
+- `assets/politmenu/font/main_menu.json` and `assets/minecraft/font/default.json`:
+  the same main-menu glyphs registered in dedicated and default fonts.
+- `assets/politmenu/models/item/menu_hitbox.json`: transparent item model.
+- `assets/minecraft/models/item/echo_shard.json` and
+  `assets/minecraft/items/echo_shard.json`: legacy and modern item mappings.
+- `examples/main_menu.json`: click-region layout and tab title strings.
+- `previews/main_menu.png`: nearest-neighbor preview, currently 704×832.
+
+## Vocabulary
+
+- **Hero artwork**: decorative illustration above the menu body.
+- **Title plaque**: framed title strip below the hero artwork.
+- **Menu canvas**: the patterned panel supporting the controls.
+- **Action card**: a large illustrated button with a label band and patterned body.
+- **Tab bar**: bottom navigation with active and inactive tab states.
+- **Click region**: inventory slots assigned to an action independently of its art.
+- **Bitmap glyph layer**: title-rendered image used to compose the menu.
+
+## Layout
+
+Use 54 inventory slots: 6 rows of 9, indexed from zero. Sizes below are width ×
+height in slots. Each slot spans 18 logical pixels. Card origins are
+`(8 + column * 18, 94 + row * 18)` within the 176×208 menu glyph.
+
+- Shop (`МАГАЗИН`): 3×2; columns 0–2, rows 0–1; click anchor 1;
+  slots 0, 1, 2, 9, 10, 11.
+- Donate (`ДОНАТ`): 3×3; columns 3–5, rows 0–2; anchor 3;
+  slots 3, 4, 5, 12, 13, 14, 21, 22, 23.
+- Free (`ХАЛЯВА`): 3×2; columns 6–8, rows 0–1; anchor 6;
+  slots 6, 7, 8, 15, 16, 17.
+- Media (`МЕДИА`): 3×2; columns 0–2, rows 2–3; anchor 18;
+  slots 18, 19, 20, 27, 28, 29.
+- Profile (`ПРОФИЛЬ`): 3×2; columns 6–8, rows 2–3; anchor 24;
+  slots 24, 25, 26, 33, 34, 35.
+- Teleport (`ТЕЛЕПОРТ`): 3×1; columns 3–5, row 3; anchor 30;
+  slots 30, 31, 32.
+- Slots 36–44 are a spacer row.
+- Money (`ДЕНЮЖКИ`): slots 45–47.
+- Main (`ОСНОВНОЕ`): slots 48–50; selected on the implemented page.
+- Mechanics (`МЕХАНИКИ`): slots 51–53.
+
+Shop's slot 1 is an anchor inside the left card, not the top-left origin of a
+3-wide block. This avoids overlap with Donate. The manifest's `slots` arrays are
+the explicit click regions.
+
+Cards are 52 logical pixels wide and `rows * 18 - 2` pixels high. Tab origins are
+`(8 + index * 54, 184)`; each tab is 52×18. The preserved plaque title is
+`ГЛАВНОЕ МЕНЮ`.
+
+## Accepted visual details
+
+- Label faces: `#FFFFFF`; text shadow: `#171719`, directly one logical pixel down.
+- Active tab lettering: `#B87B49`; inactive lettering remains white.
+- Active tabs use recessed darker orange styling; inactive tabs are raised and
+  brighter. Labels move down one pixel in the pressed state.
+- Font baseline: narrow 4×6 glyphs with naturally wider letters. The current `Д`
+  bitmap is `01110/01010/01010/10001/11111/10001`.
+- Card label bands remain dark and free of patterns. Patterns are tonal, not
+  white, and remain below the separator.
+- Broken paired diagonal hatching: Shop and Profile.
+- Nested chevrons: Donate and Media.
+- Open diamond lattice: Free and Teleport. Very little body is visible on the
+  one-row Teleport card.
+
+### Accepted icon placement
+
+The generator draws internally at 2×. Coordinates in this subsection describe
+that internal image unless explicitly marked as logical coordinates.
+
+- Donate sprite: fit within 64×64; other illustrated card sprites: within 42×42.
+  Align each at `(card_width - sprite_width - 2,
+  card_height - sprite_height - 2)`. These are maximum sizes preserving aspect.
+- Media logos fit within 26×26. Their logical top-left positions are Telegram
+  `(2, 12)`, VK `(19, 12)`, YouTube `(36, 12)`, TikTok `(10, 21)`, and Discord
+  `(28, 21)`. Multiply coordinates by 2 for internal compositing.
+- Teleport pearl fits within 26×26 internally. Its global logical origin is
+  `(105, 159)`; internally it is composited at `(210, 318)`. Its decorative
+  extension into the spacer area is intentional.
+
+Do not infer that the user wants all icon artwork inset: that trial was explicitly
+reverted. Media logos remain unframed despite the object icons retaining keylines.
+
+## Font composition and click items
+
+The dedicated font ID is `politmenu:main_menu`. All four bitmap providers use
+`height: 208`, `ascent: 89`, and a single 176×208 source image.
+
+- `U+E724`: initial space advance −8.
+- `U+E720`: main menu artwork, `politmenu:gui/main_menu.png`.
+- `U+E725`: space advance −177 to overlay the tab bar.
+- `U+E721`: Money-selected tab bar, `politmenu:gui/nav_money.png`.
+- `U+E722`: Main-selected tab bar, `politmenu:gui/nav_main.png`.
+- `U+E723`: Mechanics-selected tab bar, `politmenu:gui/nav_mechanics.png`.
+
+The Main title is the four-character sequence
+`\uE724\uE720\uE725\uE722`. In a plugin supporting legacy color codes it is
+`&f`; for JSON components use white text and the relevant font.
+Avoid extra spaces, bold, or italic styling, which disturb composition.
+
+Replacing the final glyph changes only the tab bar, not the page content. The
+transparent click item is `ECHO_SHARD`, CustomModelData 10004, mapped to
+`politmenu:item/menu_hitbox`. In the modern component representation, use the
+first `floats` entry. Preserve the fallback boundary at 10005 and existing
+unrelated item mappings.
+
+Server integration must supply actions and cancel item movement. The repository
+does not contain a server menu handler, and no particular menu plugin is selected.
+Do not fabricate a plugin configuration or destination commands.
