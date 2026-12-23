@@ -1,0 +1,23 @@
+{
+        "parent": "item/weapons/mauserc96",
+	"display": {
+		"thirdperson_righthand": {
+			"rotation": [-13, 0, 0],
+			"translation": [0, 0.75, -1.75],
+			"scale": [0.8, 0.8, 0.8]
+		},
+		"thirdperson_lefthand": {
+			"rotation": [-13, 0, 0],
+			"translation": [0, 0.75, -1.75],
+			"scale": [0.8, 0.8, 0.8]
+		},
+		"firstperson_righthand": {
+			"rotation": [7, 0, 0],
+			"translation": [-8.82, 6.25, -10]
+		},
+		"firstperson_lefthand": {
+			"rotation": [7, 0, 0],
+			"translation": [-8.98, 6.25, -10]
+		}
+	}
+}

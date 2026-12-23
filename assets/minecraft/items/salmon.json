@@ -1,0 +1,54 @@
+{
+	"model": {
+	  "type": "minecraft:range_dispatch",
+	  "property": "minecraft:custom_model_data",
+	  "entries": [
+		{
+		  "threshold": 1,
+		  "model": {
+			"type": "minecraft:model",
+			"model": "minecraft:item/salmon/bluegill"
+		  }
+		},
+		{
+			"threshold": 2,
+			"model": {
+			  "type": "minecraft:model",
+			  "model": "minecraft:item/salmon/brown_trout"
+			}
+		},
+		{
+			"threshold": 3,
+			"model": {
+			  "type": "minecraft:model",
+			  "model": "minecraft:item/salmon/tuna"
+			}
+		},
+		{
+			"threshold": 4,
+			"model": {
+			  "type": "minecraft:model",
+			  "model": "minecraft:item/salmon/capitaine"
+			}
+		},
+		{
+			"threshold": 5,
+			"model": {
+			  "type": "minecraft:model",
+			  "model": "minecraft:item/salmon/angler_fish"
+			}
+		},
+		{
+			"threshold": 6,
+			"model": {
+			  "type": "minecraft:model",
+			  "model": "minecraft:item/salmon/armored_catfish"
+			}
+		}
+	  ],
+	  "fallback": {
+		"type": "minecraft:model",
+		"model": "minecraft:item/salmon"
+	  }
+	}
+}

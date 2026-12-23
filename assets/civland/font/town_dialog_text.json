@@ -1,0 +1,30 @@
+{
+  "providers": [
+    {
+      "type": "space",
+      "advances": {
+        " ": 6
+      }
+    },
+    {
+      "type": "bitmap",
+      "file": "civland:font/town_text.png",
+      "height": 12,
+      "ascent": 10,
+      "chars": [
+        "!\"#$%&'()*+,-./0",
+        "123456789:;<=>?@",
+        "ABCDEFGHIJKLMNOP",
+        "QRSTUVWXYZ[\\]^_`",
+        "abcdefghijklmnop",
+        "qrstuvwxyz{|}~ЀЁ",
+        "ЂЃЄЅІЇЈЉЊЋЌЍЎЏАБ",
+        "ВГДЕЖЗИЙКЛМНОПРС",
+        "ТУФХЦЧШЩЪЫЬЭЮЯаб",
+        "вгдежзийклмнопрс",
+        "туфхцчшщъыьэюяѐё",
+        "ђѓєѕіїјљњћќѝўџ⛀\u0000"
+      ]
+    }
+  ]
+}

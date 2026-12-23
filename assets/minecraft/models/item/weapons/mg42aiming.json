@@ -1,0 +1,37 @@
+{
+        "parent": "item/weapons/mg42",
+	"display": {
+		"thirdperson_righthand": {
+			"rotation": [-7, -180, 0],
+			"translation": [0, 10.25, -3.75],
+			"scale": [1.8, 1.8, 1.8]
+		},
+		"thirdperson_lefthand": {
+			"rotation": [-7, -180, 0],
+			"translation": [0, 10.25, -3.75],
+			"scale": [1.8, 1.8, 1.8]
+		},
+		"firstperson_righthand": {
+			"rotation": [1, 180, 0],
+			"translation": [-9.1, 12.95, 4.75]
+		},
+		"firstperson_lefthand": {
+			"rotation": [1, 180, 0],
+			"translation": [-9.05, 12.95, 4.75]
+		},
+		"ground": {
+			"translation": [0, 10.25, 0],
+			"scale": [2.2, 2.2, 2.2]
+		},
+		"gui": {
+			"rotation": [-40, -48, -30],
+			"translation": [2, 10, 0],
+			"scale": [1.8, 1.8, 1.8]
+		},
+		"fixed": {
+			"rotation": [83, 102, -52],
+			"translation": [-1.25, 8.5, 4.25],
+			"scale": [1.5, 1.5, 1.5]
+		}
+	}
+}

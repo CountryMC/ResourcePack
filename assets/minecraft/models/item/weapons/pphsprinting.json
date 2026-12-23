@@ -1,0 +1,21 @@
+{
+        "parent": "item/weapons/pph",
+	"display": {
+		"thirdperson_righthand": {
+			"rotation": [143.98, 0, -180],
+			"translation": [0, -1.5, -4.25]
+		},
+		"thirdperson_lefthand": {
+			"rotation": [-180, -180, -180],
+			"translation": [0, 0.25, 0.25]
+		},
+		"firstperson_righthand": {
+			"rotation": [133, 8, -180],
+			"translation": [-1, 1, 0]
+		},
+		"firstperson_lefthand": {
+			"rotation": [0, -180, 0],
+			"translation": [0, 5.25, 0]
+		}
+	}
+}

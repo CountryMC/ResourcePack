@@ -1,0 +1,17 @@
+{
+        "parent": "item/weapons/mosin",
+	"display": {
+		"thirdperson_righthand": {
+			"rotation": [-105.02, -10.42, 179.13],
+			"translation": [0, 2, 3.5]
+		},
+		"firstperson_righthand": {
+			"rotation": [-159.84, -67.77, -178.37],
+			"translation": [-8.5, 6, 5]
+		},
+		"firstperson_lefthand": {
+			"rotation": [-109.78, -0.18, -178.22],
+			"translation": [4.25, -0.5, -1]
+		}
+	}
+}

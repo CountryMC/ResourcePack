@@ -1,0 +1,50 @@
+{
+	"parent": "item/handheld",
+	"textures": {
+		"layer0": "item/feather"
+	},
+	"overrides": [
+
+        {"predicate": {"custom_model_data":0}, "model":"item/feather"},
+
+        {"predicate": {"custom_model_data":  1}, "model":"item/weapons/mosin"},
+        {"predicate": {"custom_model_data":  2}, "model":"item/weapons/gewehr41"},
+        {"predicate": {"custom_model_data":  3}, "model":"item/weapons/mauserc96"},
+        {"predicate": {"custom_model_data":  4}, "model":"item/weapons/tt"},
+        {"predicate": {"custom_model_data":  5}, "model":"item/weapons/m1garand"},
+        {"predicate": {"custom_model_data":  6}, "model":"item/weapons/mg42"},
+        {"predicate": {"custom_model_data":  7}, "model":"item/weapons/degtarev"},
+        {"predicate": {"custom_model_data":  8}, "model":"item/weapons/pph"},
+        {"predicate": {"custom_model_data":  9}, "model":"item/weapons/tompson"},
+        {"predicate": {"custom_model_data":  10}, "model":"item/weapons/mp40"},
+
+        {"predicate": {"custom_model_data":1001}, "model":"item/weapons/mosinaiming"},
+        {"predicate": {"custom_model_data":1002}, "model":"item/weapons/gewehr41aiming"},
+        {"predicate": {"custom_model_data":1003}, "model":"item/weapons/mauserc96aiming"},
+        {"predicate": {"custom_model_data":1004}, "model":"item/weapons/ttaiming"},
+        {"predicate": {"custom_model_data":1005}, "model":"item/weapons/m1garandaiming"},
+        {"predicate": {"custom_model_data":1006}, "model":"item/weapons/mg42aiming"},
+        {"predicate": {"custom_model_data":1007}, "model":"item/weapons/degtarevaiming"},
+        {"predicate": {"custom_model_data":1008}, "model":"item/weapons/pphaiming"},
+        {"predicate": {"custom_model_data":1009}, "model":"item/weapons/tompsonaiming"},
+        {"predicate": {"custom_model_data":1010}, "model":"item/weapons/mp40aiming"},
+
+        {"predicate": {"custom_model_data":2001}, "model":"item/weapons/mosinsprinting"},
+        {"predicate": {"custom_model_data":2002}, "model":"item/weapons/gewehr41sprinting"},
+        {"predicate": {"custom_model_data":2003}, "model":"item/weapons/mauserc96sprinting"},
+        {"predicate": {"custom_model_data":2004}, "model":"item/weapons/ttsprinting"},
+        {"predicate": {"custom_model_data":2005}, "model":"item/weapons/m1garandsprinting"},
+        {"predicate": {"custom_model_data":2006}, "model":"item/weapons/mg42sprinting"},
+        {"predicate": {"custom_model_data":2007}, "model":"item/weapons/degtarevsprinting"},
+        {"predicate": {"custom_model_data":2008}, "model":"item/weapons/pphsprinting"},
+        {"predicate": {"custom_model_data":2009}, "model":"item/weapons/tompsonsprinting"},
+        {"predicate": {"custom_model_data":2010}, "model":"item/weapons/mp40sprinting"},
+        
+        {"predicate": {"custom_model_data":9000}, "model":"item/weapons/ammo_7_62_63"},
+        {"predicate": {"custom_model_data":9001}, "model":"item/weapons/ammo_7_92_57"},
+        {"predicate": {"custom_model_data":9002}, "model":"item/weapons/ammo_7_62_54"},
+        {"predicate": {"custom_model_data":9003}, "model":"item/weapons/ammo_magazin_tt"},
+        {"predicate": {"custom_model_data":9004}, "model":"item/weapons/ammo_magazin_mauserc96"},
+        {"predicate": {"custom_model_data":9005}, "model":"item/weapons/ammo_9_19"}
+	]
+}

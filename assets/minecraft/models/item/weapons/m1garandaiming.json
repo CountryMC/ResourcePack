@@ -1,0 +1,14 @@
+{
+        "parent": "item/weapons/m1garand",
+	"display": {
+		"firstperson_righthand": {
+			"rotation": [180, 0, -180],
+			"translation": [-8.95, 7.3, 5.75]
+		},
+		"firstperson_lefthand": {
+			"rotation": [-109.78, -0.18, -178.22],
+			"translation": [4.25, -0.5, -1],
+			"scale": [0.2, 0.2, 0.2]
+		}
+	}
+}

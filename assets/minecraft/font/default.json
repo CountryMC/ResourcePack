@@ -1,0 +1,1994 @@
+{
+    "providers": [
+        {
+            "type": "bitmap",
+            "file": "minecraft:icons/artifact.png",
+            "ascent": 8,
+            "height": 9,
+            "chars": [
+                "\u8005"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "minecraft:icons/legendary.png",
+            "ascent": 8,
+            "height": 9,
+            "chars": [
+                "\u8004"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "minecraft:icons/epic.png",
+            "ascent": 8,
+            "height": 9,
+            "chars": [
+                "\u8003"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "minecraft:icons/rare.png",
+            "ascent": 8,
+            "height": 9,
+            "chars": [
+                "\u8002"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "minecraft:icons/special.png",
+            "ascent": 8,
+            "height": 9,
+            "chars": [
+                "\u8001"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "minecraft:icons/common.png",
+            "ascent": 8,
+            "height": 9,
+            "chars": [
+                "\u8000"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "minecraft:icons/rome10.png",
+            "ascent": 8,
+            "height": 9,
+            "chars": [
+                "\u20C6"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "minecraft:icons/rome9.png",
+            "ascent": 8,
+            "height": 9,
+            "chars": [
+                "\u20C5"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "minecraft:icons/rome8.png",
+            "ascent": 8,
+            "height": 9,
+            "chars": [
+                "\u20C4"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "minecraft:icons/rome7.png",
+            "ascent": 8,
+            "height": 9,
+            "chars": [
+                "\u20C3"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "minecraft:icons/rome6.png",
+            "ascent": 8,
+            "height": 9,
+            "chars": [
+                "\u20C2"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "minecraft:icons/rome5.png",
+            "ascent": 8,
+            "height": 9,
+            "chars": [
+                "\u20C1"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "minecraft:icons/rome4.png",
+            "ascent": 8,
+            "height": 9,
+            "chars": [
+                "\u20C0"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "minecraft:icons/rome3.png",
+            "ascent": 8,
+            "height": 9,
+            "chars": [
+                "\u20B9"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "minecraft:icons/rome2.png",
+            "ascent": 8,
+            "height": 9,
+            "chars": [
+                "\u20B8"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "minecraft:icons/rome1.png",
+            "ascent": 8,
+            "height": 9,
+            "chars": [
+                "\u20B7"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "minecraft:icons/warmaster.png",
+            "ascent": 8,
+            "height": 9,
+            "chars": [
+                "\u20B6"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "minecraft:icons/warmarshal.png",
+            "ascent": 8,
+            "height": 9,
+            "chars": [
+                "\u20B5"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "minecraft:icons/warlord_staff.png",
+            "ascent": 11,
+            "height": 12,
+            "chars": [
+                "\u20B4"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "minecraft:icons/3_top_flag.png",
+            "ascent": 10,
+            "height": 11,
+            "chars": [
+                "\u20B3"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "minecraft:icons/2_top_flag.png",
+            "ascent": 10,
+            "height": 11,
+            "chars": [
+                "\u20B2"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "minecraft:icons/1_top_flag.png",
+            "ascent": 10,
+            "height": 11,
+            "chars": [
+                "\u20B1"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "minecraft:icons/15_top.png",
+            "ascent": 10,
+            "height": 11,
+            "chars": [
+                "\u246E"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "minecraft:icons/14_top.png",
+            "ascent": 10,
+            "height": 11,
+            "chars": [
+                "\u246D"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "minecraft:icons/13_top.png",
+            "ascent": 10,
+            "height": 11,
+            "chars": [
+                "\u246C"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "minecraft:icons/12_top.png",
+            "ascent": 10,
+            "height": 11,
+            "chars": [
+                "\u246B"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "minecraft:icons/11_top.png",
+            "ascent": 10,
+            "height": 11,
+            "chars": [
+                "\u246A"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "minecraft:icons/10_top.png",
+            "ascent": 10,
+            "height": 11,
+            "chars": [
+                "\u2469"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "minecraft:icons/9_top.png",
+            "ascent": 10,
+            "height": 11,
+            "chars": [
+                "\u2468"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "minecraft:icons/8_top.png",
+            "ascent": 10,
+            "height": 11,
+            "chars": [
+                "\u2467"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "minecraft:icons/7_top.png",
+            "ascent": 10,
+            "height": 11,
+            "chars": [
+                "\u2466"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "minecraft:icons/6_top.png",
+            "ascent": 10,
+            "height": 11,
+            "chars": [
+                "\u2465"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "minecraft:icons/5_top.png",
+            "ascent": 10,
+            "height": 11,
+            "chars": [
+                "\u2464"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "minecraft:icons/4_top.png",
+            "ascent": 10,
+            "height": 11,
+            "chars": [
+                "\u2463"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "minecraft:icons/3_top.png",
+            "ascent": 10,
+            "height": 11,
+            "chars": [
+                "\u2462"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "minecraft:icons/2_top.png",
+            "ascent": 10,
+            "height": 11,
+            "chars": [
+                "\u2461"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "minecraft:icons/1_top.png",
+            "ascent": 10,
+            "height": 11,
+            "chars": [
+                "\u2460"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "minecraft:icons/ping.png",
+            "ascent": 8,
+            "height": 9,
+            "chars": [
+                "\u20B0"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "minecraft:icons/micro_off.png",
+            "ascent": 8,
+            "height": 9,
+            "chars": [
+                "\u20AF"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "minecraft:icons/micro_on.png",
+            "ascent": 8,
+            "height": 9,
+            "chars": [
+                "\u20AE"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "minecraft:icons/money.png",
+            "ascent": 8,
+            "height": 9,
+            "chars": [
+                "\u26C0"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "minecraft:icons/kantri.png",
+            "ascent": 8,
+            "height": 9,
+            "chars": [
+                "\u20AD"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "minecraft:icons/architector.png",
+            "ascent": 8,
+            "height": 9,
+            "chars": [
+                "\uAB44"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "minecraft:icons/fish_leader.png",
+            "ascent": 8,
+            "height": 9,
+            "chars": [
+                "\uAB43"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "minecraft:icons/pvp_leader.png",
+            "ascent": 8,
+            "height": 9,
+            "chars": [
+                "\uAB42"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "minecraft:icons/dragon.png",
+            "ascent": 8,
+            "height": 9,
+            "chars": [
+                "\uAB41"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "minecraft:icons/m_kurator.png",
+            "ascent": 8,
+            "height": 9,
+            "chars": [
+                "\uAB40"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "minecraft:icons/admin.png",
+            "ascent": 8,
+            "height": 9,
+            "chars": [
+                "\uAB39"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "minecraft:icons/media_plus.png",
+            "ascent": 8,
+            "height": 9,
+            "chars": [
+                "\uAB38"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "minecraft:icons/media.png",
+            "ascent": 8,
+            "height": 9,
+            "chars": [
+                "\uAB37"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "minecraft:icons/intern.png",
+            "ascent": 8,
+            "height": 9,
+            "chars": [
+                "\uAB36"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "minecraft:icons/ml_helper.png",
+            "ascent": 8,
+            "height": 9,
+            "chars": [
+                "\uAB35"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "minecraft:icons/helper.png",
+            "ascent": 8,
+            "height": 9,
+            "chars": [
+                "\uAB34"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "minecraft:icons/ml_moder.png",
+            "ascent": 8,
+            "height": 9,
+            "chars": [
+                "\uAB33"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "minecraft:icons/moder.png",
+            "ascent": 8,
+            "height": 9,
+            "chars": [
+                "\uAB32"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "minecraft:icons/teamlead.png",
+            "ascent": 8,
+            "height": 9,
+            "chars": [
+                "\uAB31"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "minecraft:icons/curator.png",
+            "ascent": 8,
+            "height": 9,
+            "chars": [
+                "\uAB30"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "minecraft:icons/graf.png",
+            "ascent": 8,
+            "height": 9,
+            "chars": [
+                "\u24BC"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "minecraft:icons/vicont.png",
+            "ascent": 8,
+            "height": 9,
+            "chars": [
+                "\u24CB"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "minecraft:icons/baron.png",
+            "ascent": 8,
+            "height": 9,
+            "chars": [
+                "\u24B7"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "minecraft:icons/lord.png",
+            "ascent": 8,
+            "height": 9,
+            "chars": [
+                "\u24C1"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "minecraft:icons/knyaz.png",
+            "ascent": 8,
+            "height": 9,
+            "chars": [
+                "\u24C0"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "minecraft:icons/tsar.png",
+            "ascent": 8,
+            "height": 9,
+            "chars": [
+                "\u24B8"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "minecraft:icons/imperor.png",
+            "ascent": 8,
+            "height": 9,
+            "chars": [
+                "\u24BE"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "minecraft:icons/moroz.png",
+            "ascent": 8,
+            "height": 9,
+            "chars": [
+                "\u13FD"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "minecraft:icons/krasavik.png",
+            "ascent": 8,
+            "height": 9,
+            "chars": [
+                "\u13FC"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "minecraft:icons/crown.png",
+            "ascent": 8,
+            "height": 9,
+            "chars": [
+                "\u2655"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "minecraft:icons/mayor.png",
+            "ascent": 8,
+            "height": 9,
+            "chars": [
+                "\u2605"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "minecraft:icons/co-mayor.png",
+            "ascent": 8,
+            "height": 9,
+            "chars": [
+                "\u2606"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "minecraft:icons/broker.png",
+            "ascent": 8,
+            "height": 9,
+            "chars": [
+                "\u2318"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "minecraft:icons/woodcutter.png",
+            "ascent": 8,
+            "height": 9,
+            "chars": [
+                "\u2699"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "minecraft:icons/pivovar.png",
+            "ascent": 8,
+            "height": 9,
+            "chars": [
+                "\u2615"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "minecraft:icons/warrior.png",
+            "ascent": 8,
+            "height": 9,
+            "chars": [
+                "\u2694"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "minecraft:icons/builder.png",
+            "ascent": 8,
+            "height": 9,
+            "chars": [
+                "\u2692"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "minecraft:icons/farmer.png",
+            "ascent": 8,
+            "height": 9,
+            "chars": [
+                "\u2698"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "minecraft:icons/fisherman.png",
+            "ascent": 8,
+            "height": 9,
+            "chars": [
+                "\u2695"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "minecraft:icons/warlord.png",
+            "ascent": 8,
+            "height": 9,
+            "chars": [
+                "\u26E8"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "minecraft:icons/clergy.png",
+            "ascent": 8,
+            "height": 9,
+            "chars": [
+                "\u2720"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "minecraft:icons/diplomat.png",
+            "ascent": 8,
+            "height": 9,
+            "chars": [
+                "\u2709"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "minecraft:icons/citizen.png",
+            "ascent": 8,
+            "height": 9,
+            "chars": [
+                "\u25C6"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "minecraft:icons/shintoism.png",
+            "ascent": 8,
+            "height": 9,
+            "chars": [
+                "\u262F"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "minecraft:icons/christianity.png",
+            "ascent": 8,
+            "height": 9,
+            "chars": [
+                "\u271E"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "minecraft:icons/islam.png",
+            "ascent": 8,
+            "height": 9,
+            "chars": [
+                "\u263D"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "minecraft:icons/buddhism.png",
+            "ascent": 8,
+            "height": 9,
+            "chars": [
+                "\u262E"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "minecraft:icons/judaism.png",
+            "ascent": 8,
+            "height": 9,
+            "chars": [
+                "\u2721"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "minecraft:icons/local.png",
+            "ascent": 8,
+            "height": 8,
+            "chars": [
+                "\u1C00"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "minecraft:icons/global.png",
+            "ascent": 8,
+            "height": 8,
+            "chars": [
+                "\u1C01"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "minecraft:icons/town.png",
+            "ascent": 8,
+            "height": 8,
+            "chars": [
+                "\u1C02"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "minecraft:icons/nation.png",
+            "ascent": 8,
+            "height": 8,
+            "chars": [
+                "\u1C03"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "minecraft:icons/admin_chat.png",
+            "ascent": 8,
+            "height": 8,
+            "chars": [
+                "\u1C04"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "minecraft:icons/logo.png",
+            "ascent": 25,
+            "height": 25,
+            "chars": [
+                "\u13A0"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "minecraft:icons/coins.png",
+            "ascent": 8,
+            "height": 8,
+            "chars": [
+                "\u13A1"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "minecraft:icons/nick.png",
+            "ascent": 8,
+            "height": 8,
+            "chars": [
+                "\u13A2"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "minecraft:icons/status.png",
+            "ascent": 8,
+            "height": 8,
+            "chars": [
+                "\u13A3"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "minecraft:icons/kda.png",
+            "ascent": 8,
+            "height": 8,
+            "chars": [
+                "\u13A4"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "minecraft:icons/heart.png",
+            "ascent": 8,
+            "height": 9,
+            "chars": [
+                "\u13A5"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "minecraft:icons/kills.png",
+            "ascent": 8,
+            "height": 8,
+            "chars": [
+                "\u13A6"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "minecraft:icons/death.png",
+            "ascent": 8,
+            "height": 8,
+            "chars": [
+                "\u13A7"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "minecraft:icons/coin.png",
+            "ascent": 8,
+            "height": 8,
+            "chars": [
+                "\u13A8"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "minecraft:icons/time.png",
+            "ascent": 8,
+            "height": 8,
+            "chars": [
+                "\u13A9"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "minecraft:icons/city.png",
+            "ascent": 8,
+            "height": 8,
+            "chars": [
+                "\u13AA"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "minecraft:icons/gos.png",
+            "ascent": 8,
+            "height": 8,
+            "chars": [
+                "\u13AB"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "minecraft:icons/budget.png",
+            "ascent": 8,
+            "height": 8,
+            "chars": [
+                "\u13AC"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "minecraft:icons/tax.png",
+            "ascent": 8,
+            "height": 8,
+            "chars": [
+                "\u13AD"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "minecraft:icons/online.png",
+            "ascent": 8,
+            "height": 8,
+            "chars": [
+                "\u13AE"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "minecraft:icons/population.png",
+            "ascent": 8,
+            "height": 8,
+            "chars": [
+                "\u13AF"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "minecraft:icons/square.png",
+            "ascent": 8,
+            "height": 8,
+            "chars": [
+                "\u13B0"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "minecraft:icons/hurt.png",
+            "ascent": 8,
+            "height": 8,
+            "chars": [
+                "\u13B1"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "minecraft:icons/shield.png",
+            "ascent": 8,
+            "height": 8,
+            "chars": [
+                "\u13B2"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "minecraft:icons/ping.png",
+            "ascent": 8,
+            "height": 8,
+            "chars": [
+                "\u13B3"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "minecraft:icons/flags/arm.png",
+            "ascent": 8,
+            "height": 8,
+            "chars": [
+                "\u0B05"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "minecraft:icons/flags/azb.png",
+            "ascent": 8,
+            "height": 8,
+            "chars": [
+                "\u0B06"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "minecraft:icons/flags/est.png",
+            "ascent": 8,
+            "height": 8,
+            "chars": [
+                "\u0B07"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "minecraft:icons/flags/gruz.png",
+            "ascent": 8,
+            "height": 8,
+            "chars": [
+                "\u0B08"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "minecraft:icons/flags/kirk.png",
+            "ascent": 8,
+            "height": 8,
+            "chars": [
+                "\u0B09"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "minecraft:icons/flags/kz.png",
+            "ascent": 8,
+            "height": 8,
+            "chars": [
+                "\u0B0A"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "minecraft:icons/flags/lit.png",
+            "ascent": 8,
+            "height": 8,
+            "chars": [
+                "\u0B0B"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "minecraft:icons/flags/lat.png",
+            "ascent": 8,
+            "height": 8,
+            "chars": [
+                "\u0B0C"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "minecraft:icons/flags/mold.png",
+            "ascent": 8,
+            "height": 8,
+            "chars": [
+                "\u0B0F"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "minecraft:icons/flags/ru.png",
+            "ascent": 8,
+            "height": 8,
+            "chars": [
+                "\u0B13"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "minecraft:icons/flags/taj.png",
+            "ascent": 8,
+            "height": 8,
+            "chars": [
+                "\u0B14"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "minecraft:icons/flags/tur.png",
+            "ascent": 8,
+            "height": 8,
+            "chars": [
+                "\u0B15"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "minecraft:icons/flags/ukr.png",
+            "ascent": 8,
+            "height": 8,
+            "chars": [
+                "\u0B16"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "minecraft:icons/flags/usa.png",
+            "ascent": 8,
+            "height": 8,
+            "chars": [
+                "\u0B30"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "minecraft:icons/flags/uzb.png",
+            "ascent": 8,
+            "height": 8,
+            "chars": [
+                "\u0B17"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "minecraft:icons/flags/afg.png",
+            "ascent": 8,
+            "height": 8,
+            "chars": [
+                "\u0B18"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "minecraft:icons/flags/arg.png",
+            "ascent": 8,
+            "height": 8,
+            "chars": [
+                "\u0B19"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "minecraft:icons/flags/blr.png",
+            "ascent": 8,
+            "height": 8,
+            "chars": [
+                "\u0B1A"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "minecraft:icons/flags/blrn.png",
+            "ascent": 8,
+            "height": 8,
+            "chars": [
+                "\u0B32"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "minecraft:icons/flags/cis.png",
+            "ascent": 8,
+            "height": 8,
+            "chars": [
+                "\u0B33"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "minecraft:icons/flags/bra.png",
+            "ascent": 8,
+            "height": 8,
+            "chars": [
+                "\u0B1B"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "minecraft:icons/flags/bul.png",
+            "ascent": 8,
+            "height": 8,
+            "chars": [
+                "\u0B1C"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "minecraft:icons/flags/can.png",
+            "ascent": 8,
+            "height": 8,
+            "chars": [
+                "\u0B1D"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "minecraft:icons/flags/cub.png",
+            "ascent": 8,
+            "height": 8,
+            "chars": [
+                "\u0B2E"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "minecraft:icons/flags/eng.png",
+            "ascent": 8,
+            "height": 8,
+            "chars": [
+                "\u0B1E"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "minecraft:icons/flags/esp.png",
+            "ascent": 8,
+            "height": 8,
+            "chars": [
+                "\u0B1F"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "minecraft:icons/flags/fin.png",
+            "ascent": 8,
+            "height": 8,
+            "chars": [
+                "\u0B20"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "minecraft:icons/flags/fra.png",
+            "ascent": 8,
+            "height": 8,
+            "chars": [
+                "\u0B21"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "minecraft:icons/flags/ger.png",
+            "ascent": 8,
+            "height": 8,
+            "chars": [
+                "\u0B22"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "minecraft:icons/flags/irl.png",
+            "ascent": 8,
+            "height": 8,
+            "chars": [
+                "\u0B23"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "minecraft:icons/flags/ita.png",
+            "ascent": 8,
+            "height": 8,
+            "chars": [
+                "\u0B24"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "minecraft:icons/flags/jap.png",
+            "ascent": 8,
+            "height": 8,
+            "chars": [
+                "\u0B2F"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "minecraft:icons/flags/ott.png",
+            "ascent": 8,
+            "height": 8,
+            "chars": [
+                "\u0B25"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "minecraft:icons/flags/pap.png",
+            "ascent": 8,
+            "height": 8,
+            "chars": [
+                "\u0B26"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "minecraft:icons/flags/pol.png",
+            "ascent": 8,
+            "height": 8,
+            "chars": [
+                "\u0B27"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "minecraft:icons/flags/rom.png",
+            "ascent": 8,
+            "height": 8,
+            "chars": [
+                "\u0B28"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "minecraft:icons/flags/spa.png",
+            "ascent": 8,
+            "height": 8,
+            "chars": [
+                "\u0B2A"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "minecraft:icons/flags/swe.png",
+            "ascent": 8,
+            "height": 8,
+            "chars": [
+                "\u0B2B"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "minecraft:icons/flags/sssr.png",
+            "ascent": 8,
+            "height": 8,
+            "chars": [
+                "\u0B2C"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "minecraft:icons/flags/ri.png",
+            "ascent": 8,
+            "height": 8,
+            "chars": [
+                "\u0B2D"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "minecraft:icons/tg.png",
+            "ascent": 8,
+            "height": 9,
+            "chars": [
+                "\u1238"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "minecraft:icons/rank1.png",
+            "ascent": 8,
+            "height": 9,
+            "chars": [
+                "\u2C00"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "minecraft:icons/rank2.png",
+            "ascent": 8,
+            "height": 9,
+            "chars": [
+                "\u2C01"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "minecraft:icons/rank3.png",
+            "ascent": 8,
+            "height": 9,
+            "chars": [
+                "\u2C02"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "minecraft:icons/rank4.png",
+            "ascent": 8,
+            "height": 9,
+            "chars": [
+                "\u2C03"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "minecraft:icons/rank5.png",
+            "ascent": 8,
+            "height": 9,
+            "chars": [
+                "\u2C04"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "minecraft:icons/rank6.png",
+            "ascent": 8,
+            "height": 9,
+            "chars": [
+                "\u2C05"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "minecraft:icons/rank7.png",
+            "ascent": 8,
+            "height": 9,
+            "chars": [
+                "\u2C06"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "minecraft:icons/rank8.png",
+            "ascent": 8,
+            "height": 9,
+            "chars": [
+                "\u2C07"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "minecraft:icons/rank9.png",
+            "ascent": 8,
+            "height": 9,
+            "chars": [
+                "\u2C08"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "minecraft:icons/rank10.png",
+            "ascent": 8,
+            "height": 9,
+            "chars": [
+                "\u2C09"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "minecraft:icons/rank11.png",
+            "ascent": 8,
+            "height": 9,
+            "chars": [
+                "\u2C0A"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "minecraft:icons/rank12.png",
+            "ascent": 8,
+            "height": 9,
+            "chars": [
+                "\u2C0B"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "minecraft:icons/rank13.png",
+            "ascent": 8,
+            "height": 9,
+            "chars": [
+                "\u2C0C"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "minecraft:icons/rank14.png",
+            "ascent": 8,
+            "height": 9,
+            "chars": [
+                "\u2C0D"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "minecraft:icons/rank15.png",
+            "ascent": 8,
+            "height": 9,
+            "chars": [
+                "\u2C0E"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "minecraft:icons/rank16.png",
+            "ascent": 8,
+            "height": 9,
+            "chars": [
+                "\u2C0F"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "minecraft:icons/rank17.png",
+            "ascent": 8,
+            "height": 9,
+            "chars": [
+                "\u2C10"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "minecraft:icons/rank18.png",
+            "ascent": 8,
+            "height": 9,
+            "chars": [
+                "\u2C11"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "minecraft:icons/rank19.png",
+            "ascent": 8,
+            "height": 9,
+            "chars": [
+                "\u2C12"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "minecraft:icons/rank20.png",
+            "ascent": 8,
+            "height": 9,
+            "chars": [
+                "\u2C13"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "minecraft:icons/rank21.png",
+            "ascent": 8,
+            "height": 9,
+            "chars": [
+                "\u2C14"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "minecraft:icons/rank22.png",
+            "ascent": 8,
+            "height": 9,
+            "chars": [
+                "\u2C15"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "minecraft:icons/rank23.png",
+            "ascent": 8,
+            "height": 9,
+            "chars": [
+                "\u2C16"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "minecraft:icons/rank24.png",
+            "ascent": 8,
+            "height": 9,
+            "chars": [
+                "\u2C17"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "minecraft:icons/rank25.png",
+            "ascent": 8,
+            "height": 9,
+            "chars": [
+                "\u2C18"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "minecraft:icons/rank26.png",
+            "ascent": 8,
+            "height": 9,
+            "chars": [
+                "\u2C19"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "minecraft:icons/rank27.png",
+            "ascent": 8,
+            "height": 9,
+            "chars": [
+                "\u2C1A"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "minecraft:icons/rank28.png",
+            "ascent": 8,
+            "height": 9,
+            "chars": [
+                "\u2C1B"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "minecraft:icons/rank29.png",
+            "ascent": 8,
+            "height": 9,
+            "chars": [
+                "\u2C1C"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "minecraft:icons/rank30.png",
+            "ascent": 8,
+            "height": 9,
+            "chars": [
+                "\u2C1D"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "minecraft:icons/rank31.png",
+            "ascent": 8,
+            "height": 9,
+            "chars": [
+                "\u2C1E"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "minecraft:icons/rank32.png",
+            "ascent": 8,
+            "height": 9,
+            "chars": [
+                "\u2C1F"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "minecraft:icons/rank33.png",
+            "ascent": 8,
+            "height": 9,
+            "chars": [
+                "\u2C20"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "minecraft:icons/rank34.png",
+            "ascent": 8,
+            "height": 9,
+            "chars": [
+                "\u2C21"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "minecraft:icons/rank35.png",
+            "ascent": 8,
+            "height": 9,
+            "chars": [
+                "\u2C22"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "minecraft:icons/rank36.png",
+            "ascent": 8,
+            "height": 9,
+            "chars": [
+                "\u2C23"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "minecraft:icons/rank37.png",
+            "ascent": 8,
+            "height": 9,
+            "chars": [
+                "\u2C24"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "minecraft:icons/rank38.png",
+            "ascent": 8,
+            "height": 9,
+            "chars": [
+                "\u2C25"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "minecraft:icons/rank39.png",
+            "ascent": 8,
+            "height": 9,
+            "chars": [
+                "\u2C26"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "minecraft:icons/rank40.png",
+            "ascent": 8,
+            "height": 9,
+            "chars": [
+                "\u2C27"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "minecraft:icons/rank41.png",
+            "ascent": 8,
+            "height": 9,
+            "chars": [
+                "\u2C28"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "minecraft:icons/rank42.png",
+            "ascent": 8,
+            "height": 9,
+            "chars": [
+                "\u2C29"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "minecraft:icons/rank43.png",
+            "ascent": 8,
+            "height": 9,
+            "chars": [
+                "\u2C2A"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "minecraft:icons/rank44.png",
+            "ascent": 8,
+            "height": 9,
+            "chars": [
+                "\u2C2B"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "minecraft:icons/rank45.png",
+            "ascent": 8,
+            "height": 9,
+            "chars": [
+                "\u2C2C"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "minecraft:icons/rank46.png",
+            "ascent": 8,
+            "height": 9,
+            "chars": [
+                "\u2C2D"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "minecraft:icons/rank47.png",
+            "ascent": 8,
+            "height": 9,
+            "chars": [
+                "\u2C2E"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "minecraft:icons/rank48.png",
+            "ascent": 8,
+            "height": 9,
+            "chars": [
+                "\u2C2F"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "minecraft:icons/rank49.png",
+            "ascent": 8,
+            "height": 9,
+            "chars": [
+                "\u2C30"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "minecraft:icons/rank50.png",
+            "ascent": 8,
+            "height": 9,
+            "chars": [
+                "\u2C31"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "minecraft:icons/rank51.png",
+            "ascent": 8,
+            "height": 9,
+            "chars": [
+                "\u2C32"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "minecraft:icons/rank52.png",
+            "ascent": 8,
+            "height": 9,
+            "chars": [
+                "\u2C33"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "minecraft:icons/rank53.png",
+            "ascent": 8,
+            "height": 9,
+            "chars": [
+                "\u2C34"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "minecraft:icons/rank54.png",
+            "ascent": 8,
+            "height": 9,
+            "chars": [
+                "\u2C35"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "minecraft:icons/rank55.png",
+            "ascent": 8,
+            "height": 9,
+            "chars": [
+                "\u2C36"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "minecraft:icons/rank56.png",
+            "ascent": 8,
+            "height": 9,
+            "chars": [
+                "\u2C37"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "minecraft:icons/rank57.png",
+            "ascent": 8,
+            "height": 9,
+            "chars": [
+                "\u2C38"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "minecraft:icons/rank58.png",
+            "ascent": 8,
+            "height": 9,
+            "chars": [
+                "\u2C39"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "minecraft:icons/rank59.png",
+            "ascent": 8,
+            "height": 9,
+            "chars": [
+                "\u2C3A"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "minecraft:icons/rank60.png",
+            "ascent": 8,
+            "height": 9,
+            "chars": [
+                "\u2C3B"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "minecraft:icons/rank61.png",
+            "ascent": 8,
+            "height": 9,
+            "chars": [
+                "\u2C3C"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "minecraft:icons/rank62.png",
+            "ascent": 8,
+            "height": 9,
+            "chars": [
+                "\u2C3D"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "minecraft:icons/rank63.png",
+            "ascent": 8,
+            "height": 9,
+            "chars": [
+                "\u2C3E"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "minecraft:icons/rank64.png",
+            "ascent": 8,
+            "height": 9,
+            "chars": [
+                "\u2C3F"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "minecraft:icons/rank65.png",
+            "ascent": 8,
+            "height": 9,
+            "chars": [
+                "\u2C40"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "minecraft:icons/rank66.png",
+            "ascent": 8,
+            "height": 9,
+            "chars": [
+                "\u2C41"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "minecraft:icons/rank67.png",
+            "ascent": 8,
+            "height": 9,
+            "chars": [
+                "\u2C42"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "minecraft:icons/rank68.png",
+            "ascent": 8,
+            "height": 9,
+            "chars": [
+                "\u2C43"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "minecraft:icons/rank69.png",
+            "ascent": 8,
+            "height": 9,
+            "chars": [
+                "\u2C44"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "minecraft:icons/rank70.png",
+            "ascent": 8,
+            "height": 9,
+            "chars": [
+                "\u2C45"
+            ]
+        }
+    ]
+}
+

@@ -1,0 +1,15 @@
+{
+        "parent": "item/weapons/tt",
+	"display": {
+		"firstperson_righthand": {
+			"rotation": [40, -83, 60],
+			"translation": [-2.75, 2.25, -1.5],
+			"scale": [1.2, 1.2, 1.2]
+		},
+		"firstperson_lefthand": {
+			"rotation": [40, -83, 60],
+			"translation": [-2.75, 2.25, -1.5],
+			"scale": [1.2, 1.2, 1.2]
+		}
+	}
+}

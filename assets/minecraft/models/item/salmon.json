@@ -1,0 +1,15 @@
+{
+	"parent": "item/generated",
+	"textures": {
+		"layer0": "item/salmon"
+	},
+	
+	"overrides": [
+		{ "predicate": { "custom_model_data": 1}, "model": "item/salmon/angler_fish" },
+		{ "predicate": { "custom_model_data": 2}, "model": "item/salmon/armored_catfish" },
+		{ "predicate": { "custom_model_data": 3}, "model": "item/salmon/bluegill" },
+		{ "predicate": { "custom_model_data": 4}, "model": "item/salmon/brown_trout" },
+		{ "predicate": { "custom_model_data": 5}, "model": "item/salmon/capitaine" },
+		{ "predicate": { "custom_model_data": 6}, "model": "item/salmon/tuna" }
+	]
+}
