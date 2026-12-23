@@ -476,7 +476,7 @@
     {
       "type": "bitmap",
       "file": "minecraft:icons/kantri.png",
-      "ascent": 8,
+      "ascent": 9,
       "height": 9,
       "chars": [
         "₭"
@@ -926,8 +926,8 @@
     {
       "type": "bitmap",
       "file": "minecraft:icons/coins.png",
-      "ascent": 8,
-      "height": 8,
+      "ascent": 9,
+      "height": 9,
       "chars": [
         "Ꭱ"
       ]
