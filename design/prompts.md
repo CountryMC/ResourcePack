@@ -18,3 +18,12 @@ Edit this sprite atlas only: preserve the exact ten sprites, their design, pixel
 В меню используются только пять нижних значков этого атласа.
 
 Edit this pixel art sprite atlas. Preserve the top row five item sprites EXACTLY unchanged (chest, crown, gift, portrait, pearl). Edit only bottom row five social icons: remove ALL gold medal rims, ivory outer borders, black outer outline rings, and all decorative framing. Replace them with clean recognizable official-style pixel logos, with no outline or stroke: Telegram white paper plane on solid blue circle, white VK letters on solid blue rounded square, YouTube white play triangle on solid red rounded rectangle, TikTok cyan pink and white musical note with NO surrounding black disc or border, Discord white controller mark on solid violet rounded square. Keep same centers, order, equal cell positions and approximately same total size as original bottom row icons. Crisp pixel art with flat filled silhouettes, no border, no gold, no white keyline, no shadows around icons. Empty space fully transparent without speckles. Output same 5 columns by 2 rows layout. Top row unchanged. No text labels.
+
+## Mechanics icons
+
+Generated sprite atlas: six isolated Minecraft pixel-art objects, trophy, medieval city hall, crafting workbench, crossed swords, quest scroll, and folded world map with compass; crisp pixels, dark outline, transparent background. Source: `design/mechanics-icons.png`.
+
+Current mechanics atlas revision: six separated inventory icons for a trophy,
+small town building, crafting table, crossed swords, quest scroll, and folded
+world map; designed for a 20×20 pixel grid with broad shapes, few colors, and
+strong outlines. The generator adds the light keyline at the final pixel scale.

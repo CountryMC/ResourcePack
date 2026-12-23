@@ -1,2 +1,19 @@
-/dist
-/previews
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+.env
+.env.*
+
+# Build and preview output
+/dist/
+/previews/
+/build/
+
+# Editor and OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

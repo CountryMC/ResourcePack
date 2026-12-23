@@ -47,7 +47,7 @@ LETTERS = {
 def text(im, label, y, center=None, color='#ffffff'):
     glyphs = [LETTERS[c].split('/') for c in label.upper()]
     width = sum(len(g[0])+1 for g in glyphs)-1
-    assert width <= im.width-8, (label, width, im.width)
+    assert width <= im.width-6, (label, width, im.width)
     x = ((im.width if center is None else center*2)-width)//2
     d=ImageDraw.Draw(im)
     # Thin letter faces with a shadow exactly one pixel down, without sideways offset.
@@ -63,6 +63,7 @@ PALETTES = {
 'shop':('#143c52','#37849c','#8ed8de'), 'donate':('#783100','#e58b0d','#ffe37c'),
 'free':('#66301a','#b95b29','#ffc478'), 'media':('#30245d','#6654a4','#b6adf1'),
 'profile':('#552148','#aa5683','#f9bad4'), 'teleport':('#284619','#679530','#c6eb75')}
+PALETTES['silver']=('#424448','#a3a3a3','#e5e5e5')
 
 def panel(w,h,palette,pattern=0):
     dark,base,light=palette
@@ -205,13 +206,151 @@ def main():
             out=ROOT/'previews';out.mkdir(exist_ok=True)
             preview=preview.resize((176,208),Image.NEAREST)
             preview.resize((704,832),Image.NEAREST).save(out/'main_menu.png')
+    # Money page uses its own full-frame glyph and the existing selected tab overlay.
+    money=Image.open(GUI/'menu_6.png').convert('RGBA')
+    text(money,'ГЛАВНОЕ МЕНЮ',81)
+    money=money.resize((352,416),Image.NEAREST)
+    money_cards=[('countrycoins','КАНТРИКОИНЫ',0,2,'donate',0),
+                 ('exchange','ОБМЕННИК',3,2,'shop',1),
+                 ('coins','МОНЕТЫ',6,2,'silver',2),
+                 ('earnings','ЗАРАБОТОК',18,1,'teleport',0),
+                 ('market','МИРОВОЙ РЫНОК',21,2,'shop',2),
+                 ('services','УСЛУГИ',24,1,'media',1),
+                 ('bets','СТАВКИ',27,1,'free',2),
+                 ('orders','ОРДЕР',33,1,'profile',0)]
+    money_buttons=[]
+    for key,label,slot,rows,color,pattern in money_cards:
+        col,row=slot%9,slot//9
+        card=panel(52,rows*18-2,PALETTES[color],pattern)
+        if key in ('countrycoins','market'):
+            # Split long labels across two quiet bands without compressing glyphs.
+            lines=('КАНТРИ','КОИНЫ') if key=='countrycoins' else ('МИРОВОЙ','РЫНОК')
+            d=ImageDraw.Draw(card);d.rectangle((3,3,48,20),fill=PALETTES[color][0])
+            d.line((3,21,48,21),fill=PALETTES[color][2])
+            text(card,lines[0],4);text(card,lines[1],13)
+        else:
+            text(card,label,5)
+        card=card.resize((104,(rows*18-2)*2),Image.NEAREST)
+        if key in ('countrycoins','coins'):
+            filename='countrycoin-20x20.png' if key=='countrycoins' else 'coins-v3-20x20.png'
+            tile=Image.open(ROOT/'design/currency-icons'/filename).convert('RGBA').resize((32,32),Image.NEAREST)
+            card.alpha_composite(tile,(card.width-tile.width-4,card.height-tile.height-4))
+        elif key=='exchange':
+            # Pixel-for-pixel exchange emblem, with a dark outline and metal bevels.
+            from PIL import ImageFilter
+            pixels=[
+                '..............',
+                '.........hh...',
+                '..hhhhhhhhlh..',
+                '.hggggggggglh.',
+                '.hggggggggglhl',
+                '..sssssssgllh.',
+                '.........ssh..',
+                '..............',
+                '..ww..........',
+                '.wllwwwwwwww..',
+                'wllccccccccww.',
+                '.wllccccccccw.',
+                '..wwddddddddd.',
+                '...dd.........',
+            ]
+            palette={'h':'#fff0aa','g':'#e5ad31','l':'#f8d45c','s':'#a66e16',
+                     'w':'#f7f7f7','c':'#bcbcbc','d':'#777777'}
+            emblem=Image.new('RGBA',(14,14))
+            for y,pixel_row in enumerate(pixels):
+                assert len(pixel_row)==14
+                for x,pixel in enumerate(pixel_row):
+                    if pixel!='.': emblem.putpixel((x,y),tuple(bytes.fromhex(palette[pixel][1:]))+(255,))
+            mask=emblem.getchannel('A')
+            outline=mask.filter(ImageFilter.MaxFilter(3))
+            framed=Image.new('RGBA',emblem.size,'#25272a');framed.putalpha(outline)
+            framed.alpha_composite(emblem)
+            card.alpha_composite(framed.resize((28,28),Image.NEAREST),(38,37))
+        elif rows==2:
+            icon(card,'shop')
+        money.alpha_composite(card,((8+col*18)*2,(94+row*18)*2))
+        slots=[(row+dy)*9+col+dx for dy in range(rows) for dx in range(3)]
+        money_buttons.append(dict(id=key,label=label,slot=slot,size=[3,rows],slots=slots))
+    money.resize((176,208),Image.NEAREST).save(GUI/'money_menu.png')
+    money_preview=money.copy()
+    money_nav=Image.open(GUI/'nav_money.png').convert('RGBA').resize((352,416),Image.NEAREST)
+    money_preview.alpha_composite(money_nav)
+    money_preview.resize((176,208),Image.NEAREST).resize((704,832),Image.NEAREST).save(ROOT/'previews/money_menu.png')
+    write_json(ROOT/'examples/money_menu.json',dict(rows=6,font='politmenu:main_menu',
+        title='\ue724\ue726\ue725\ue721',title_color='white',slot_indexing='zero_based',
+        transparent_item=dict(material='ECHO_SHARD',custom_model_data=10004),buttons=money_buttons,
+        navigation=[dict(id='money',label='ДЕНЮЖКИ',slots=[45,46,47],title='\ue724\ue726\ue725\ue721'),
+                    dict(id='main',label='ОСНОВНОЕ',slots=[48,49,50],title='\ue724\ue720\ue725\ue722'),
+                    dict(id='mechanics',label='МЕХАНИКИ',slots=[51,52,53],title='\ue724\ue727\ue725\ue723')]))
+    # Mechanics page: six 3x2 action cards, each with a separate click region.
+    mechanics=Image.open(GUI/'menu_6.png').convert('RGBA')
+    text(mechanics,'ГЛАВНОЕ МЕНЮ',81)
+    mechanics=mechanics.resize((352,416),Image.NEAREST)
+    atlas=Image.open(ROOT/'design/mechanics-icons.png').convert('RGBA')
+    mechanics_cards=[('events','ИВЕНТЫ',0,'donate',0),('city','ГОРОД',3,'free',1),
+                     ('crafts','КРАФТЫ',6,'shop',2),('duels','ДУЭЛИ',18,'profile',2),
+                     ('world_map','КАРТА МИРА',21,'teleport',0),('quests','КВЕСТЫ',24,'media',1)]
+    atlas_index={'events':0,'city':1,'crafts':2,'duels':3,'quests':4,'world_map':5}
+    mechanics_buttons=[]
+    for key,label,slot,color,pattern in mechanics_cards:
+        col,row=slot%9,slot//9
+        card=panel(52,34,PALETTES[color],pattern)
+        if key=='world_map':
+            d=ImageDraw.Draw(card);d.rectangle((3,3,48,20),fill=PALETTES[color][0])
+            d.line((3,21,48,21),fill=PALETTES[color][2])
+            text(card,'КАРТА',4);text(card,'МИРА',13)
+        else:
+            text(card,label,5)
+        card=card.resize((104,68),Image.NEAREST)
+        n=atlas_index[key]
+        tile=atlas.crop((n*atlas.width//6,0,(n+1)*atlas.width//6,atlas.height))
+        # Ignore faint generated background specks when trimming the sprite.
+        alpha=tile.getchannel('A').point(lambda value: 255 if value >= 192 else 0)
+        tile.putalpha(alpha)
+        bbox=alpha.getbbox()
+        if bbox: tile=tile.crop(bbox)
+        # Reduce the illustration with area sampling before snapping it to the
+        # logical pixel grid. Nearest sampling directly from the large atlas
+        # aliases tiny highlights into noise at inventory scale.
+        from PIL import ImageEnhance
+        # Include the one-pixel keyline in the same 21px maximum used by
+        # the other illustrated cards; the two-line map label needs less height.
+        limit=10 if key=='world_map' else 19
+        tile.thumbnail((limit,limit),Image.LANCZOS)
+        tile=ImageEnhance.Contrast(tile).enhance(1.12)
+        alpha=tile.getchannel('A').point(lambda value:255 if value>=110 else 0)
+        tile.putalpha(alpha)
+        # Add a one-logical-pixel ivory keyline outside the illustrated sprite.
+        from PIL import ImageFilter
+        padded=Image.new('RGBA',(tile.width+2,tile.height+2))
+        padded.alpha_composite(tile,(1,1))
+        outline=padded.getchannel('A').filter(ImageFilter.MaxFilter(3))
+        framed=Image.new('RGBA',padded.size,'#fff4d8')
+        framed.putalpha(outline)
+        framed.alpha_composite(padded)
+        tile=framed
+        tile=tile.resize((tile.width*2,tile.height*2),Image.NEAREST)
+        card.alpha_composite(tile,(card.width-tile.width-2,card.height-tile.height-2))
+        mechanics.alpha_composite(card,((8+col*18)*2,(94+row*18)*2))
+        slots=[(row+dy)*9+col+dx for dy in range(2) for dx in range(3)]
+        mechanics_buttons.append(dict(id=key,label=label,slot=slot,size=[3,2],slots=slots))
+    mechanics.resize((176,208),Image.NEAREST).save(GUI/'mechanics_menu.png')
+    mechanics_preview=mechanics.copy()
+    mechanics_preview.alpha_composite(Image.open(GUI/'nav_mechanics.png').convert('RGBA').resize((352,416),Image.NEAREST))
+    mechanics_preview.resize((176,208),Image.NEAREST).resize((704,832),Image.NEAREST).save(ROOT/'previews/mechanics_menu.png')
+    navigation_items=[dict(id='money',label='ДЕНЮЖКИ',slots=[45,46,47],title='\ue724\ue726\ue725\ue721'),
+                      dict(id='main',label='ОСНОВНОЕ',slots=[48,49,50],title='\ue724\ue720\ue725\ue722'),
+                      dict(id='mechanics',label='МЕХАНИКИ',slots=[51,52,53],title='\ue724\ue727\ue725\ue723')]
+    write_json(ROOT/'examples/mechanics_menu.json',dict(rows=6,font='politmenu:main_menu',
+        title='\ue724\ue727\ue725\ue723',title_color='white',slot_indexing='zero_based',
+        transparent_item=dict(material='ECHO_SHARD',custom_model_data=10004),buttons=mechanics_buttons,navigation=navigation_items))
     providers=[{'type':'space','advances':{'\ue724':-8,'\ue725':-177}}]
-    for char,file in [('\ue720','main_menu'),('\ue721','nav_money'),('\ue722','nav_main'),('\ue723','nav_mechanics')]:
+    for char,file in [('\ue727','mechanics_menu'),('\ue726','money_menu'),('\ue720','main_menu'),('\ue721','nav_money'),('\ue722','nav_main'),('\ue723','nav_mechanics')]:
         providers.append(dict(type='bitmap',file=f'politmenu:gui/{file}.png',ascent=89,height=208,chars=[char]))
     write_json(ROOT/'assets/politmenu/font/main_menu.json',dict(providers=providers))
     default_path=ROOT/'assets/minecraft/font/default.json'
     default=json.loads(default_path.read_text(encoding='utf-8'))
-    owned={'politmenu:gui/'+name+'.png' for name in ('main_menu','nav_money','nav_main','nav_mechanics')}
+    owned={'politmenu:gui/'+name+'.png' for name in ('main_menu','money_menu','mechanics_menu','nav_money','nav_main','nav_mechanics')}
     default['providers']=[p for p in default['providers'] if p.get('file') not in owned and not
         (p.get('type')=='space' and '\ue724' in p.get('advances',{}))]
     default['providers']=providers+default['providers']
@@ -219,7 +358,7 @@ def main():
     write_json(ROOT/'examples/main_menu.json',dict(rows=6,font='politmenu:main_menu',title='\ue724\ue720\ue725\ue722',
         title_color='white',slot_indexing='zero_based',transparent_item=dict(material='ECHO_SHARD',custom_model_data=10004),
         buttons=buttons,navigation=[dict(id=k,label=v,slots=list(range(45+i*3,48+i*3)),
-        title='\ue724\ue720\ue725'+chr(0xe721+i)) for i,(k,v) in enumerate(tabs)]))
+        title=('\ue724\ue726\ue725\ue721' if k=='money' else ('\ue724\ue727\ue725\ue723' if k=='mechanics' else '\ue724\ue720\ue725'+chr(0xe721+i)))) for i,(k,v) in enumerate(tabs)]))
     Image.new('RGBA',(16,16)).save(ROOT/'assets/politmenu/textures/item/menu_hitbox.png')
     write_json(ROOT/'assets/politmenu/models/item/menu_hitbox.json',{'parent':'minecraft:item/generated','textures':{'layer0':'politmenu:item/menu_hitbox'}})
 

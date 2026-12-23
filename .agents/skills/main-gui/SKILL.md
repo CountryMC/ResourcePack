@@ -51,6 +51,13 @@ working result with that preview.
 - Use illustrated pixel objects with deliberate shading, dark outlines, and a
   light keyline, matching the current menu. Do not replace them with
   crude geometric placeholders.
+- Mechanics icons have a one-logical-pixel light keyline. Include that keyline
+  in the same 21×21 logical-pixel maximum as the ordinary card icons. Keep the
+  world-map icon smaller to clear its two-line label. Preserve their accepted
+  bottom-right placement; do not make them larger or add a general inset.
+- Design illustrations to read at their actual menu size: use clear silhouettes
+  and restrained detail. Check source transparency and crop stray faint pixels
+  before scaling; inspect both the native GUI and an integer enlargement.
 - The Media card contains Telegram, VK, YouTube, TikTok, and Discord. These five
   logos have no decorative outline, ivory keyline, gold rim, or medal frame.
 - Preserve the accepted icon sizes and edge placement by default. The user
@@ -79,9 +86,9 @@ item model provides click regions; it does not draw the visible cards.
 - If a requested layout change affects integration, update the slot manifest and
   documentation with it. Treat visual overlap and click-region overlap as
   separate concerns; decorative icons may extend beyond a click region.
-- Only the Main page is implemented. Other tabs have visual states, not complete
-  pages. Do not invent server commands or claim that a resource pack handles
-  clicks, cancels item movement, or opens server menus by itself.
+- Main, Money, and Mechanics have distinct page glyphs and title sequences;
+  use the current manifest for each. Do not invent server commands or claim that
+  a resource pack handles clicks, cancels item movement, or opens menus itself.
 
 ## Finish and verify
 

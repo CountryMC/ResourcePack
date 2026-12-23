@@ -9,6 +9,24 @@
     },
     {
       "type": "bitmap",
+      "file": "politmenu:gui/mechanics_menu.png",
+      "ascent": 89,
+      "height": 208,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "politmenu:gui/money_menu.png",
+      "ascent": 89,
+      "height": 208,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
       "file": "politmenu:gui/main_menu.png",
       "ascent": 89,
       "height": 208,

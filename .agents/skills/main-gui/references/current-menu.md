@@ -14,14 +14,16 @@ Minecraft UI requirements.
   and menu canvas. Other `menu_*.png` files are shared frames; preserve them.
 - `design/main-menu-icons.png`: illustrated object atlas.
 - `design/media-icons.png`: the unframed social-logo atlas.
+- `design/mechanics-icons.png`: the illustrated mechanics icon atlas.
+- `design/currency-icons/`: the approved 20×20 currency icon sources.
 - `design/prompts.md`: image-generation prompts and source notes.
 - `assets/politmenu/font/main_menu.json` and `assets/minecraft/font/default.json`:
   the same main-menu glyphs registered in dedicated and default fonts.
 - `assets/politmenu/models/item/menu_hitbox.json`: transparent item model.
 - `assets/minecraft/models/item/echo_shard.json` and
   `assets/minecraft/items/echo_shard.json`: legacy and modern item mappings.
-- `examples/main_menu.json`: click-region layout and tab title strings.
-- `previews/main_menu.png`: nearest-neighbor preview, currently 704×832.
+- `examples/{main,money,mechanics}_menu.json`: page click regions and titles.
+- `previews/{main,money,mechanics}_menu.png`: page previews at 704×832.
 
 ## Vocabulary
 
@@ -53,7 +55,7 @@ height in slots. Each slot spans 18 logical pixels. Card origins are
   slots 30, 31, 32.
 - Slots 36–44 are a spacer row.
 - Money (`ДЕНЮЖКИ`): slots 45–47.
-- Main (`ОСНОВНОЕ`): slots 48–50; selected on the implemented page.
+- Main (`ОСНОВНОЕ`): slots 48–50; selected on the Main page.
 - Mechanics (`МЕХАНИКИ`): slots 51–53.
 
 Shop's slot 1 is an anchor inside the left card, not the top-left origin of a
@@ -93,17 +95,26 @@ that internal image unless explicitly marked as logical coordinates.
 - Teleport pearl fits within 26×26 internally. Its global logical origin is
   `(105, 159)`; internally it is composited at `(210, 318)`. Its decorative
   extension into the spacer area is intentional.
+- Mechanics icons use a one-logical-pixel ivory (`#FFF4D8`) outside keyline.
+  The finished icon including the keyline fits within 42×42 internal pixels,
+  aligned at the card's lower-right edge as above. The world-map icon fits
+  within 24×24 internally to avoid covering its two-line label. These are
+  maximum dimensions, not a requirement to stretch smaller artwork.
+- Keep mechanics artwork crisp and readable at 176×208. Trim faint transparent
+  specks before scaling; keep recognizable silhouettes and avoid tiny details.
 
 Do not infer that the user wants all icon artwork inset: that trial was explicitly
 reverted. Media logos remain unframed despite the object icons retaining keylines.
 
 ## Font composition and click items
 
-The dedicated font ID is `politmenu:main_menu`. All four bitmap providers use
+The dedicated font ID is `politmenu:main_menu`. All six bitmap providers use
 `height: 208`, `ascent: 89`, and a single 176×208 source image.
 
 - `U+E724`: initial space advance −8.
 - `U+E720`: main menu artwork, `politmenu:gui/main_menu.png`.
+- `U+E726`: money page artwork, `politmenu:gui/money_menu.png`.
+- `U+E727`: mechanics page artwork, `politmenu:gui/mechanics_menu.png`.
 - `U+E725`: space advance −177 to overlay the tab bar.
 - `U+E721`: Money-selected tab bar, `politmenu:gui/nav_money.png`.
 - `U+E722`: Main-selected tab bar, `politmenu:gui/nav_main.png`.
@@ -120,6 +131,27 @@ transparent click item is `ECHO_SHARD`, CustomModelData 10004, mapped to
 first `floats` entry. Preserve the fallback boundary at 10005 and existing
 unrelated item mappings.
 
-Server integration must supply actions and cancel item movement. The repository
-does not contain a server menu handler, and no particular menu plugin is selected.
-Do not fabricate a plugin configuration or destination commands.
+Server integration must supply actions and cancel item movement. The pack does
+not implement a server menu handler. If editing a server configuration, inspect
+the live configuration and use only verified destinations; do not invent commands.
+
+## Money page
+
+The Money title is `\uE724\uE726\uE725\uE721` (`&f`). Its
+cards start at slots 0 (Countrycoins, 3×2), 3 (Exchange, 3×2), 6 (Coins,
+3×2), 18 (Earnings, 3×1), 21 (World market, 3×2), 24 (Services, 3×1),
+27 (Bets, 3×1), and 33 (Orders, 3×1). See `examples/money_menu.json` for
+the exact click regions. Countrycoins and coins use matching 20×20 shapes,
+with `#F4D03F` and `#A3A3A3` base colors and Cyrillic К and М respectively.
+The coin card uses a silver palette; Exchange has centered opposing gold and
+silver arrows. Keep two-line labels clear of artwork.
+
+## Mechanics page
+
+The mechanics page uses `politmenu:gui/mechanics_menu.png` at 176×208,
+registered as U+E727 in both fonts. Its title is `\uE724\uE727\uE725\uE723`
+(`&f` with legacy color). Its 3×2 cards start at slots 0 (Events),
+3 (City), 6 (Crafts), 18 (Duels), 21 (World map), and 24 (Quests).
+See `examples/mechanics_menu.json` for exact click regions and navigation.
+The icon atlas is `design/mechanics-icons.png`; its prompt is in `design/prompts.md`.
+Server-side menu actions remain separate from this artwork.

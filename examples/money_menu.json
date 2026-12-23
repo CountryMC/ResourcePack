@@ -1,0 +1,169 @@
+{
+  "rows": 6,
+  "font": "politmenu:main_menu",
+  "title": "",
+  "title_color": "white",
+  "slot_indexing": "zero_based",
+  "transparent_item": {
+    "material": "ECHO_SHARD",
+    "custom_model_data": 10004
+  },
+  "buttons": [
+    {
+      "id": "countrycoins",
+      "label": "КАНТРИКОИНЫ",
+      "slot": 0,
+      "size": [
+        3,
+        2
+      ],
+      "slots": [
+        0,
+        1,
+        2,
+        9,
+        10,
+        11
+      ]
+    },
+    {
+      "id": "exchange",
+      "label": "ОБМЕННИК",
+      "slot": 3,
+      "size": [
+        3,
+        2
+      ],
+      "slots": [
+        3,
+        4,
+        5,
+        12,
+        13,
+        14
+      ]
+    },
+    {
+      "id": "coins",
+      "label": "МОНЕТЫ",
+      "slot": 6,
+      "size": [
+        3,
+        2
+      ],
+      "slots": [
+        6,
+        7,
+        8,
+        15,
+        16,
+        17
+      ]
+    },
+    {
+      "id": "earnings",
+      "label": "ЗАРАБОТОК",
+      "slot": 18,
+      "size": [
+        3,
+        1
+      ],
+      "slots": [
+        18,
+        19,
+        20
+      ]
+    },
+    {
+      "id": "market",
+      "label": "МИРОВОЙ РЫНОК",
+      "slot": 21,
+      "size": [
+        3,
+        2
+      ],
+      "slots": [
+        21,
+        22,
+        23,
+        30,
+        31,
+        32
+      ]
+    },
+    {
+      "id": "services",
+      "label": "УСЛУГИ",
+      "slot": 24,
+      "size": [
+        3,
+        1
+      ],
+      "slots": [
+        24,
+        25,
+        26
+      ]
+    },
+    {
+      "id": "bets",
+      "label": "СТАВКИ",
+      "slot": 27,
+      "size": [
+        3,
+        1
+      ],
+      "slots": [
+        27,
+        28,
+        29
+      ]
+    },
+    {
+      "id": "orders",
+      "label": "ОРДЕР",
+      "slot": 33,
+      "size": [
+        3,
+        1
+      ],
+      "slots": [
+        33,
+        34,
+        35
+      ]
+    }
+  ],
+  "navigation": [
+    {
+      "id": "money",
+      "label": "ДЕНЮЖКИ",
+      "slots": [
+        45,
+        46,
+        47
+      ],
+      "title": ""
+    },
+    {
+      "id": "main",
+      "label": "ОСНОВНОЕ",
+      "slots": [
+        48,
+        49,
+        50
+      ],
+      "title": ""
+    },
+    {
+      "id": "mechanics",
+      "label": "МЕХАНИКИ",
+      "slots": [
+        51,
+        52,
+        53
+      ],
+      "title": ""
+    }
+  ]
+}
