@@ -9,6 +9,33 @@
     },
     {
       "type": "bitmap",
+      "file": "politmenu:gui/links_menu.png",
+      "ascent": 89,
+      "height": 208,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "politmenu:gui/warps_menu.png",
+      "ascent": 89,
+      "height": 208,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "politmenu:gui/rtp_menu.png",
+      "ascent": 89,
+      "height": 208,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
       "file": "politmenu:gui/mechanics_menu.png",
       "ascent": 89,
       "height": 208,
@@ -59,6 +86,87 @@
       "height": 208,
       "chars": [
         ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "politmenu:gui/link_website.png",
+      "height": 9,
+      "ascent": 8,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "politmenu:gui/link_tiktok.png",
+      "height": 9,
+      "ascent": 8,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "politmenu:gui/link_youtube.png",
+      "height": 9,
+      "ascent": 8,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "politmenu:gui/link_discord.png",
+      "height": 9,
+      "ascent": 8,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "politmenu:gui/link_telegram.png",
+      "height": 9,
+      "ascent": 8,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "politmenu:gui/link_vk.png",
+      "height": 9,
+      "ascent": 8,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "politmenu:gui/link_rules.png",
+      "height": 9,
+      "ascent": 8,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "politmenu:gui/link_wiki.png",
+      "height": 9,
+      "ascent": 8,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "politmenu:gui/link_map.png",
+      "height": 9,
+      "ascent": 8,
+      "chars": [
+        ""
       ]
     }
   ]

@@ -1,0 +1,173 @@
+{
+  "rows": 6,
+  "title": "",
+  "buttons": [
+    {
+      "id": "rtp",
+      "slot": 2,
+      "size": [
+        5,
+        2
+      ],
+      "slots": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "lines": [
+        "РАНДОМ ТЕЛЕПОРТ"
+      ],
+      "palette": "teleport",
+      "icon": "rtp"
+    },
+    {
+      "id": "portal",
+      "slot": 18,
+      "size": [
+        2,
+        2
+      ],
+      "slots": [
+        18,
+        19,
+        27,
+        28
+      ],
+      "lines": [
+        "КРАЙ"
+      ],
+      "palette": "media",
+      "icon": "portal"
+    },
+    {
+      "id": "pvp",
+      "slot": 20,
+      "size": [
+        2,
+        2
+      ],
+      "slots": [
+        20,
+        21,
+        29,
+        30
+      ],
+      "lines": [
+        "ПВП",
+        "АРЕНА"
+      ],
+      "palette": "profile",
+      "icon": "pvp"
+    },
+    {
+      "id": "case",
+      "slot": 23,
+      "size": [
+        2,
+        2
+      ],
+      "slots": [
+        23,
+        24,
+        32,
+        33
+      ],
+      "lines": [
+        "КЕЙСЫ"
+      ],
+      "palette": "donate",
+      "icon": "case"
+    },
+    {
+      "id": "cabins",
+      "slot": 25,
+      "size": [
+        2,
+        2
+      ],
+      "slots": [
+        25,
+        26,
+        34,
+        35
+      ],
+      "lines": [
+        "ПВП",
+        "КАБИНЫ"
+      ],
+      "palette": "shop",
+      "icon": "cabins"
+    },
+    {
+      "id": "skup",
+      "slot": 36,
+      "size": [
+        3,
+        2
+      ],
+      "slots": [
+        36,
+        37,
+        38,
+        45,
+        46,
+        47
+      ],
+      "lines": [
+        "СКУПЩИК"
+      ],
+      "palette": "teleport",
+      "icon": "skup"
+    },
+    {
+      "id": "anarchy",
+      "slot": 39,
+      "size": [
+        3,
+        2
+      ],
+      "slots": [
+        39,
+        40,
+        41,
+        48,
+        49,
+        50
+      ],
+      "lines": [
+        "АНАРХИЯ"
+      ],
+      "palette": "profile",
+      "icon": "anarchy"
+    },
+    {
+      "id": "tops",
+      "slot": 42,
+      "size": [
+        3,
+        2
+      ],
+      "slots": [
+        42,
+        43,
+        44,
+        51,
+        52,
+        53
+      ],
+      "lines": [
+        "ТОПЫ"
+      ],
+      "palette": "donate",
+      "icon": "tops"
+    }
+  ],
+  "back_slot": 8
+}

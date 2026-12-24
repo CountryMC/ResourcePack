@@ -1,0 +1,201 @@
+# Generated from design/links-layout.json by tools/generate_links_menu.py.
+menu_title: '&f'
+open_command: links
+register_command: true
+size: 45
+items:
+  website:
+    material: ECHO_SHARD
+    model_data: 10004
+    slot: 13
+    display_name: '&f  &#9ACDE0Сайт CountryMC'
+    lore:
+    - '&7Официальные ресурсы &fCountryMC'
+    - '&#9ACDE0countrymc.net'
+    - ''
+    - '&eНажмите, чтобы получить ссылку'
+    left_click_commands:
+    - '[close]'
+    - '[json] {"text":"","extra":[{"text":" ","font":"minecraft:default","color":"white"},{"text":"Сайт CountryMC  ›  ","color":"#9ACDE0"},{"text":"countrymc.net","color":"white","underlined":true}],"clickEvent":{"action":"open_url","value":"https://countrymc.net"},"hoverEvent":{"action":"show_text","contents":{"text":"Открыть Сайт CountryMC","color":"yellow"}}}'
+    right_click_commands:
+    - '[close]'
+    - '[json] {"text":"","extra":[{"text":" ","font":"minecraft:default","color":"white"},{"text":"Сайт CountryMC  ›  ","color":"#9ACDE0"},{"text":"countrymc.net","color":"white","underlined":true}],"clickEvent":{"action":"open_url","value":"https://countrymc.net"},"hoverEvent":{"action":"show_text","contents":{"text":"Открыть Сайт CountryMC","color":"yellow"}}}'
+  tiktok:
+    material: ECHO_SHARD
+    model_data: 10004
+    slot: 20
+    display_name: '&f  &#50E1DETikTok'
+    lore:
+    - '&7Официальные ресурсы &fCountryMC'
+    - '&#50E1DEtiktok.com/@countrymcpolit'
+    - ''
+    - '&eНажмите, чтобы получить ссылку'
+    left_click_commands:
+    - '[close]'
+    - '[json] {"text":"","extra":[{"text":" ","font":"minecraft:default","color":"white"},{"text":"TikTok  ›  ","color":"#50E1DE"},{"text":"tiktok.com/@countrymcpolit","color":"white","underlined":true}],"clickEvent":{"action":"open_url","value":"https://tiktok.com/@countrymcpolit"},"hoverEvent":{"action":"show_text","contents":{"text":"Открыть TikTok","color":"yellow"}}}'
+    right_click_commands:
+    - '[close]'
+    - '[json] {"text":"","extra":[{"text":" ","font":"minecraft:default","color":"white"},{"text":"TikTok  ›  ","color":"#50E1DE"},{"text":"tiktok.com/@countrymcpolit","color":"white","underlined":true}],"clickEvent":{"action":"open_url","value":"https://tiktok.com/@countrymcpolit"},"hoverEvent":{"action":"show_text","contents":{"text":"Открыть TikTok","color":"yellow"}}}'
+  youtube:
+    material: ECHO_SHARD
+    model_data: 10004
+    slot: 21
+    display_name: '&f  &#FF6767YouTube'
+    lore:
+    - '&7Официальные ресурсы &fCountryMC'
+    - '&#FF6767www.youtube.com/@countrymc_'
+    - ''
+    - '&eНажмите, чтобы получить ссылку'
+    left_click_commands:
+    - '[close]'
+    - '[json] {"text":"","extra":[{"text":" ","font":"minecraft:default","color":"white"},{"text":"YouTube  ›  ","color":"#FF6767"},{"text":"www.youtube.com/@countrymc_","color":"white","underlined":true}],"clickEvent":{"action":"open_url","value":"https://www.youtube.com/@countrymc_"},"hoverEvent":{"action":"show_text","contents":{"text":"Открыть YouTube","color":"yellow"}}}'
+    right_click_commands:
+    - '[close]'
+    - '[json] {"text":"","extra":[{"text":" ","font":"minecraft:default","color":"white"},{"text":"YouTube  ›  ","color":"#FF6767"},{"text":"www.youtube.com/@countrymc_","color":"white","underlined":true}],"clickEvent":{"action":"open_url","value":"https://www.youtube.com/@countrymc_"},"hoverEvent":{"action":"show_text","contents":{"text":"Открыть YouTube","color":"yellow"}}}'
+  discord:
+    material: ECHO_SHARD
+    model_data: 10004
+    slot: 22
+    display_name: '&f  &#A4ADFFDiscord'
+    lore:
+    - '&7Официальные ресурсы &fCountryMC'
+    - '&#A4ADFFdsc.gg/countrymc'
+    - ''
+    - '&eНажмите, чтобы получить ссылку'
+    left_click_commands:
+    - '[close]'
+    - '[json] {"text":"","extra":[{"text":" ","font":"minecraft:default","color":"white"},{"text":"Discord  ›  ","color":"#A4ADFF"},{"text":"dsc.gg/countrymc","color":"white","underlined":true}],"clickEvent":{"action":"open_url","value":"https://dsc.gg/countrymc"},"hoverEvent":{"action":"show_text","contents":{"text":"Открыть Discord","color":"yellow"}}}'
+    right_click_commands:
+    - '[close]'
+    - '[json] {"text":"","extra":[{"text":" ","font":"minecraft:default","color":"white"},{"text":"Discord  ›  ","color":"#A4ADFF"},{"text":"dsc.gg/countrymc","color":"white","underlined":true}],"clickEvent":{"action":"open_url","value":"https://dsc.gg/countrymc"},"hoverEvent":{"action":"show_text","contents":{"text":"Открыть Discord","color":"yellow"}}}'
+  telegram:
+    material: ECHO_SHARD
+    model_data: 10004
+    slot: 23
+    display_name: '&f  &#76CDFFTelegram'
+    lore:
+    - '&7Официальные ресурсы &fCountryMC'
+    - '&#76CDFFt.me/country_mc'
+    - ''
+    - '&eНажмите, чтобы получить ссылку'
+    left_click_commands:
+    - '[close]'
+    - '[json] {"text":"","extra":[{"text":" ","font":"minecraft:default","color":"white"},{"text":"Telegram  ›  ","color":"#76CDFF"},{"text":"t.me/country_mc","color":"white","underlined":true}],"clickEvent":{"action":"open_url","value":"https://t.me/country_mc"},"hoverEvent":{"action":"show_text","contents":{"text":"Открыть Telegram","color":"yellow"}}}'
+    right_click_commands:
+    - '[close]'
+    - '[json] {"text":"","extra":[{"text":" ","font":"minecraft:default","color":"white"},{"text":"Telegram  ›  ","color":"#76CDFF"},{"text":"t.me/country_mc","color":"white","underlined":true}],"clickEvent":{"action":"open_url","value":"https://t.me/country_mc"},"hoverEvent":{"action":"show_text","contents":{"text":"Открыть Telegram","color":"yellow"}}}'
+  vk:
+    material: ECHO_SHARD
+    model_data: 10004
+    slot: 24
+    display_name: '&f  &#72B9FFВКонтакте'
+    lore:
+    - '&7Официальные ресурсы &fCountryMC'
+    - '&#72B9FFvk.com/countrymc'
+    - ''
+    - '&eНажмите, чтобы получить ссылку'
+    left_click_commands:
+    - '[close]'
+    - '[json] {"text":"","extra":[{"text":" ","font":"minecraft:default","color":"white"},{"text":"ВКонтакте  ›  ","color":"#72B9FF"},{"text":"vk.com/countrymc","color":"white","underlined":true}],"clickEvent":{"action":"open_url","value":"https://vk.com/countrymc"},"hoverEvent":{"action":"show_text","contents":{"text":"Открыть ВКонтакте","color":"yellow"}}}'
+    right_click_commands:
+    - '[close]'
+    - '[json] {"text":"","extra":[{"text":" ","font":"minecraft:default","color":"white"},{"text":"ВКонтакте  ›  ","color":"#72B9FF"},{"text":"vk.com/countrymc","color":"white","underlined":true}],"clickEvent":{"action":"open_url","value":"https://vk.com/countrymc"},"hoverEvent":{"action":"show_text","contents":{"text":"Открыть ВКонтакте","color":"yellow"}}}'
+  rules:
+    material: ECHO_SHARD
+    model_data: 10004
+    slot: 30
+    display_name: '&f  &#F2D18CПравила сервера'
+    lore:
+    - '&7Официальные ресурсы &fCountryMC'
+    - '&#F2D18Cwiki.countrymc.net/rules'
+    - ''
+    - '&eНажмите, чтобы получить ссылку'
+    left_click_commands:
+    - '[close]'
+    - '[json] {"text":"","extra":[{"text":" ","font":"minecraft:default","color":"white"},{"text":"Правила сервера  ›  ","color":"#F2D18C"},{"text":"wiki.countrymc.net/rules","color":"white","underlined":true}],"clickEvent":{"action":"open_url","value":"https://wiki.countrymc.net/rules"},"hoverEvent":{"action":"show_text","contents":{"text":"Открыть Правила сервера","color":"yellow"}}}'
+    right_click_commands:
+    - '[close]'
+    - '[json] {"text":"","extra":[{"text":" ","font":"minecraft:default","color":"white"},{"text":"Правила сервера  ›  ","color":"#F2D18C"},{"text":"wiki.countrymc.net/rules","color":"white","underlined":true}],"clickEvent":{"action":"open_url","value":"https://wiki.countrymc.net/rules"},"hoverEvent":{"action":"show_text","contents":{"text":"Открыть Правила сервера","color":"yellow"}}}'
+  wiki:
+    material: ECHO_SHARD
+    model_data: 10004
+    slot: 31
+    display_name: '&f  &#97DFB6Вики CountryMC'
+    lore:
+    - '&7Официальные ресурсы &fCountryMC'
+    - '&#97DFB6wiki.countrymc.net/'
+    - ''
+    - '&eНажмите, чтобы получить ссылку'
+    left_click_commands:
+    - '[close]'
+    - '[json] {"text":"","extra":[{"text":" ","font":"minecraft:default","color":"white"},{"text":"Вики CountryMC  ›  ","color":"#97DFB6"},{"text":"wiki.countrymc.net/","color":"white","underlined":true}],"clickEvent":{"action":"open_url","value":"https://wiki.countrymc.net/"},"hoverEvent":{"action":"show_text","contents":{"text":"Открыть Вики CountryMC","color":"yellow"}}}'
+    right_click_commands:
+    - '[close]'
+    - '[json] {"text":"","extra":[{"text":" ","font":"minecraft:default","color":"white"},{"text":"Вики CountryMC  ›  ","color":"#97DFB6"},{"text":"wiki.countrymc.net/","color":"white","underlined":true}],"clickEvent":{"action":"open_url","value":"https://wiki.countrymc.net/"},"hoverEvent":{"action":"show_text","contents":{"text":"Открыть Вики CountryMC","color":"yellow"}}}'
+  map:
+    material: ECHO_SHARD
+    model_data: 10004
+    slot: 32
+    display_name: '&f  &#7BD5F3Карта мира'
+    lore:
+    - '&7Официальные ресурсы &fCountryMC'
+    - '&#7BD5F3vega.countrymc.net'
+    - ''
+    - '&eНажмите, чтобы получить ссылку'
+    left_click_commands:
+    - '[close]'
+    - '[json] {"text":"","extra":[{"text":" ","font":"minecraft:default","color":"white"},{"text":"Карта мира  ›  ","color":"#7BD5F3"},{"text":"vega.countrymc.net","color":"white","underlined":true}],"clickEvent":{"action":"open_url","value":"https://vega.countrymc.net"},"hoverEvent":{"action":"show_text","contents":{"text":"Открыть Карта мира","color":"yellow"}}}'
+    right_click_commands:
+    - '[close]'
+    - '[json] {"text":"","extra":[{"text":" ","font":"minecraft:default","color":"white"},{"text":"Карта мира  ›  ","color":"#7BD5F3"},{"text":"vega.countrymc.net","color":"white","underlined":true}],"clickEvent":{"action":"open_url","value":"https://vega.countrymc.net"},"hoverEvent":{"action":"show_text","contents":{"text":"Открыть Карта мира","color":"yellow"}}}'
+  back:
+    material: ECHO_SHARD
+    model_data: 10002
+    slot: 8
+    display_name: '&fНазад'
+    lore:
+    - '&7Вернуться в главное меню'
+    left_click_commands:
+    - '[openguimenu] main'
+    right_click_commands:
+    - '[openguimenu] main'
+  background:
+    material: ECHO_SHARD
+    model_data: 10004
+    display_name: ' '
+    slots:
+    - 0
+    - 1
+    - 2
+    - 3
+    - 4
+    - 5
+    - 6
+    - 7
+    - 9
+    - 10
+    - 11
+    - 12
+    - 14
+    - 15
+    - 16
+    - 17
+    - 18
+    - 19
+    - 25
+    - 26
+    - 27
+    - 28
+    - 29
+    - 33
+    - 34
+    - 35
+    - 36
+    - 37
+    - 38
+    - 39
+    - 40
+    - 41
+    - 42
+    - 43
+    - 44

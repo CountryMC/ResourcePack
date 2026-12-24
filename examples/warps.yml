@@ -1,0 +1,154 @@
+menu_title: '&f'
+open_command: warps
+register_command: true
+size: 54
+items:
+  rtp:
+    display_name: '&fРандом телепорт по карте мира'
+    left_click_commands:
+    - '[openguimenu] rtp'
+    material: ECHO_SHARD
+    model_data: 10004
+    slots:
+    - 2
+    - 3
+    - 4
+    - 5
+    - 6
+    - 11
+    - 12
+    - 13
+    - 14
+    - 15
+  portal:
+    material: ECHO_SHARD
+    display_name: '&#f4d03fТелепорт в Край'
+    lore:
+    - ' &f➥ &7&o/warp portal'
+    - ''
+    - ' &f➪ &7&o&nКЛИК&r &f- &fтелепорт'
+    left_click_commands:
+    - '[player] warp portal'
+    model_data: 10004
+    slots:
+    - 18
+    - 19
+    - 27
+    - 28
+  pvp:
+    material: ECHO_SHARD
+    display_name: '&#f4d03fПВП Арена'
+    lore:
+    - ' &f➥ &7&o/warp pvp'
+    - ''
+    - ' &f➪ &7&o&nКЛИК&r &f- &fтелепорт'
+    left_click_commands:
+    - '[player] warp pvp'
+    model_data: 10004
+    slots:
+    - 20
+    - 21
+    - 29
+    - 30
+  case:
+    material: ECHO_SHARD
+    display_name: '&#f4d03fКейсы'
+    lore:
+    - ' &f➥ &7&o/warp cases'
+    - ''
+    - ' &f➪ &7&o&nКЛИК&r &f- &fтелепорт'
+    left_click_commands:
+    - '[player] warp cases'
+    model_data: 10004
+    slots:
+    - 23
+    - 24
+    - 32
+    - 33
+  cabins:
+    material: ECHO_SHARD
+    display_name: '&#f4d03fПВП-кабинки'
+    lore:
+    - ' &f➥ &7&o/warp cabins'
+    - ''
+    - ' &f➪ &7&o&nКЛИК&r &f- &fтелепорт'
+    left_click_commands:
+    - '[player] warp cabins'
+    model_data: 10004
+    slots:
+    - 25
+    - 26
+    - 34
+    - 35
+  skup:
+    material: ECHO_SHARD
+    display_name: '&#f4d03fСкупщик'
+    lore:
+    - ' &f➥ &7&o/warp skup'
+    - ''
+    - ' &f➪ &7&o&nКЛИК&r &f- &fтелепорт'
+    left_click_commands:
+    - '[player] warp skup'
+    model_data: 10004
+    slots:
+    - 36
+    - 37
+    - 38
+    - 45
+    - 46
+    - 47
+  anarchy:
+    material: ECHO_SHARD
+    display_name: '&#f4d03fМир анархии'
+    lore:
+    - ' &f➥ &7&o/warp anarchy'
+    - ''
+    - ' &f➪ &7&o&nКЛИК&r &f- &fтелепорт'
+    left_click_commands:
+    - '[player] warp anarchy'
+    model_data: 10004
+    slots:
+    - 39
+    - 40
+    - 41
+    - 48
+    - 49
+    - 50
+  tops:
+    material: ECHO_SHARD
+    display_name: '&#f4d03fТопы'
+    lore:
+    - ' &f➥ &7&o/warp tops'
+    - ''
+    - ' &f➪ &7&o&nКЛИК&r &f- &fтелепорт'
+    left_click_commands:
+    - '[player] warp tops'
+    model_data: 10004
+    slots:
+    - 42
+    - 43
+    - 44
+    - 51
+    - 52
+    - 53
+  back:
+    material: ECHO_SHARD
+    model_data: 10002
+    slot: 8
+    display_name: '&fНазад'
+    left_click_commands:
+    - '[openguimenu] main'
+  background:
+    material: ECHO_SHARD
+    model_data: 10004
+    slots:
+    - 0
+    - 1
+    - 7
+    - 9
+    - 10
+    - 16
+    - 17
+    - 22
+    - 31
+    display_name: ' '

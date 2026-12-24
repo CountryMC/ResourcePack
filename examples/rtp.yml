@@ -1,0 +1,150 @@
+menu_title: '&f'
+open_command: rtp
+register_command: true
+size: 54
+items:
+  '1':
+    material: ECHO_SHARD
+    display_name: '&f&lВосточная Европа'
+    lore:
+    - ''
+    - ' &f➪ &7&o&nКЛИК&r &f- &fподтвердить телепорт'
+    left_click_commands:
+    - '[player] randomteleport west_eu'
+    model_data: 10004
+    slots:
+    - 14
+    - 15
+    - 23
+  '2':
+    material: ECHO_SHARD
+    display_name: '&f&lЗападная Европа'
+    lore:
+    - ''
+    - ' &f➪ &7&o&nКЛИК&r &f- &fподтвердить телепорт'
+    left_click_commands:
+    - '[player] randomteleport east_eu'
+    model_data: 10004
+    slots:
+    - 12
+    - 13
+    - 21
+    - 22
+  '3':
+    material: ECHO_SHARD
+    display_name: '&f&lСибирь'
+    lore:
+    - ''
+    - ' &f➪ &7&o&nКЛИК&r &f- &fподтвердить телепорт'
+    left_click_commands:
+    - '[player] randomteleport siberia'
+    model_data: 10004
+    slots:
+    - 5
+    - 6
+    - 7
+    - 16
+    - 17
+  '4':
+    material: ECHO_SHARD
+    display_name: '&f&lАзия'
+    lore:
+    - ''
+    - ' &f➪ &7&o&nКЛИК&r &f- &fподтвердить телепорт'
+    left_click_commands:
+    - '[player] randomteleport asia'
+    model_data: 10004
+    slots:
+    - 24
+    - 25
+    - 26
+    - 32
+    - 33
+    - 34
+    - 35
+  '5':
+    material: ECHO_SHARD
+    display_name: '&f&lАфрика'
+    lore:
+    - ''
+    - ' &f➪ &7&o&nКЛИК&r &f- &fподтвердить телепорт'
+    left_click_commands:
+    - '[player] randomteleport africa'
+    model_data: 10004
+    slots:
+    - 30
+    - 31
+    - 39
+    - 40
+    - 41
+    - 49
+  '6':
+    material: ECHO_SHARD
+    display_name: '&f&lАвстралия'
+    lore:
+    - ''
+    - ' &f➪ &7&o&nКЛИК&r &f- &fподтвердить телепорт'
+    left_click_commands:
+    - '[player] randomteleport australia'
+    model_data: 10004
+    slots:
+    - 42
+    - 43
+    - 44
+    - 51
+    - 52
+    - 53
+  '7':
+    material: ECHO_SHARD
+    display_name: '&f&lСеверная Америка'
+    lore:
+    - ''
+    - ' &f➪ &7&o&nКЛИК&r &f- &fподтвердить телепорт'
+    left_click_commands:
+    - '[player] randomteleport north_america'
+    model_data: 10004
+    slots:
+    - 0
+    - 1
+    - 2
+    - 9
+    - 10
+    - 11
+    - 18
+    - 19
+    - 20
+    - 29
+  '8':
+    material: ECHO_SHARD
+    display_name: '&f&lЮжная Америка'
+    lore:
+    - ''
+    - ' &f➪ &7&o&nКЛИК&r &f- &fподтвердить телепорт'
+    left_click_commands:
+    - '[player] randomteleport south_america'
+    model_data: 10004
+    slots:
+    - 28
+    - 37
+    - 38
+    - 46
+    - 47
+    - 48
+  back:
+    material: ECHO_SHARD
+    model_data: 10002
+    slot: 8
+    display_name: '&fНазад'
+    click_commands:
+    - '[openguimenu] main'
+  background:
+    material: ECHO_SHARD
+    model_data: 10004
+    display_name: ' '
+    slots:
+    - 3
+    - 4
+    - 27
+    - 36
+    - 45
+    - 50

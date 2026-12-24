@@ -1,0 +1,116 @@
+menu_title: '&0&lВарпы &7► &0/warps'
+open_command: warps
+register_command: true
+size: 54
+items:
+  'skup':
+    material: bell
+    slot: 12
+    display_name: '&#f4d03fСкупщик'
+    lore:
+      - ' &f➥ &7&o/warp skup'
+      - ''
+      - ' &f➪ &7&o&nКЛИК&r &f- &fтелепорт'
+    left_click_commands:
+      - '[player] warp skup'
+  'tops':
+    material: ladder
+    slot: 13
+    display_name: '&#f4d03fТопы'
+    lore:
+      - ' &f➥ &7&o/warp tops'
+      - ''
+      - ' &f➪ &7&o&nКЛИК&r &f- &fтелепорт'
+    left_click_commands:
+      - '[player] warp tops'
+  'portal':
+    material: end_portal_frame
+    slot: 14
+    display_name: '&#f4d03fТелепорт в Край'
+    lore:
+      - ' &f➥ &7&o/warp portal'
+      - ''
+      - ' &f➪ &7&o&nКЛИК&r &f- &fтелепорт'
+    left_click_commands:
+      - '[player] warp portal'
+  'pvp':
+    material: iron_sword
+    slot: 21
+    display_name: '&#f4d03fПВП Арена'
+    lore:
+      - ' &f➥ &7&o/warp pvp'
+      - ''
+      - ' &f➪ &7&o&nКЛИК&r &f- &fтелепорт'
+    left_click_commands:
+      - '[player] warp pvp'
+  'case':
+    material: ender_chest
+    slot: 22
+    display_name: '&#f4d03fКейсы'
+    lore:
+      - ' &f➥ &7&o/warp cases'
+      - ''
+      - ' &f➪ &7&o&nКЛИК&r &f- &fтелепорт'
+    left_click_commands:
+      - '[player] warp cases'
+  'cabins':
+    material: white_stained_glass
+    slot: 23
+    display_name: '&#f4d03fПВП-кабинки'
+    lore:
+      - ' &f➥ &7&o/warp cabins'
+      - ''
+      - ' &f➪ &7&o&nКЛИК&r &f- &fтелепорт'
+    left_click_commands:
+      - '[player] warp cabins'
+  'anarchy':
+    material: skeleton_skull
+    slot: 31
+    display_name: '&#f4d03fМир анархии'
+    lore:
+      - ' &f➥ &7&o/warp anarchy'
+      - ''
+      - ' &f➪ &7&o&nКЛИК&r &f- &fтелепорт'
+    left_click_commands:
+      - '[player] warp anarchy'
+      
+  'filler_item_white':
+    material: WHITE_STAINED_GLASS_PANE
+    display_name: ' '
+    slots:
+      - 0
+      - 1
+      - 7
+      - 8
+      - 9
+      - 17
+      - 36
+      - 44
+      - 45
+      - 46
+      - 52
+      - 53
+  'filler_item_gray':
+    material: GRAY_STAINED_GLASS_PANE
+    display_name: ' '
+    slots:
+      - 2
+      - 3
+      - 4
+      - 5
+      - 6
+      - 18
+      - 26
+      - 27
+      - 35
+      - 51
+      - 50
+      - 48
+      - 47
+  'back':
+    material: spectral_arrow
+    slot: 49
+    display_name: '&f&l⤺ &7Назад'
+    left_click_commands:
+      - '[openmenu] main'
+

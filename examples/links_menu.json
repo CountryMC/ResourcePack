@@ -1,0 +1,121 @@
+{
+  "rows": 5,
+  "title": "",
+  "slot_indexing": "zero_based",
+  "website_slot_provisional": true,
+  "buttons": [
+    {
+      "id": "website",
+      "label": "Сайт CountryMC",
+      "slot": 13,
+      "color": "9ACDE0",
+      "url": "https://countrymc.net",
+      "atlas_box": [
+        24,
+        134,
+        46,
+        158
+      ],
+      "glyph": ""
+    },
+    {
+      "id": "tiktok",
+      "label": "TikTok",
+      "slot": 20,
+      "color": "50E1DE",
+      "url": "https://tiktok.com/@countrymcpolit",
+      "atlas_box": [
+        24,
+        30,
+        46,
+        54
+      ],
+      "glyph": ""
+    },
+    {
+      "id": "youtube",
+      "label": "YouTube",
+      "slot": 21,
+      "color": "FF6767",
+      "url": "https://www.youtube.com/@countrymc_",
+      "atlas_box": [
+        50,
+        30,
+        73,
+        54
+      ],
+      "glyph": ""
+    },
+    {
+      "id": "discord",
+      "label": "Discord",
+      "slot": 22,
+      "color": "A4ADFF",
+      "url": "https://dsc.gg/countrymc",
+      "atlas_box": [
+        76,
+        30,
+        99,
+        54
+      ],
+      "glyph": ""
+    },
+    {
+      "id": "telegram",
+      "label": "Telegram",
+      "slot": 23,
+      "color": "76CDFF",
+      "url": "https://t.me/country_mc",
+      "atlas_box": [
+        102,
+        30,
+        125,
+        54
+      ],
+      "glyph": ""
+    },
+    {
+      "id": "vk",
+      "label": "ВКонтакте",
+      "slot": 24,
+      "color": "72B9FF",
+      "url": "https://vk.com/countrymc",
+      "atlas_box": [
+        102,
+        56,
+        125,
+        80
+      ],
+      "glyph": ""
+    },
+    {
+      "id": "rules",
+      "label": "Правила сервера",
+      "slot": 30,
+      "color": "F2D18C",
+      "url": "https://wiki.countrymc.net/rules",
+      "art": "rules",
+      "glyph": ""
+    },
+    {
+      "id": "wiki",
+      "label": "Вики CountryMC",
+      "slot": 31,
+      "color": "97DFB6",
+      "url": "https://wiki.countrymc.net/",
+      "art": "wiki",
+      "glyph": ""
+    },
+    {
+      "id": "map",
+      "label": "Карта мира",
+      "slot": 32,
+      "color": "7BD5F3",
+      "url": "https://vega.countrymc.net",
+      "art": "map",
+      "glyph": ""
+    }
+  ],
+  "back_slot": 8,
+  "back_menu": "main"
+}

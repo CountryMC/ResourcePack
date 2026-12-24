@@ -12,7 +12,7 @@ def validate_menu(root: Path):
             name = provider.get('file', '')
             if provider.get('type') != 'bitmap' or name not in {
                 f'politmenu:gui/{stem}.png'
-                for stem in ('main_menu', 'money_menu', 'mechanics_menu', 'nav_money', 'nav_main', 'nav_mechanics')
+                for stem in ('links_menu', 'warps_menu', 'rtp_menu', 'main_menu', 'money_menu', 'mechanics_menu', 'nav_money', 'nav_main', 'nav_mechanics')
             }:
                 continue
             namespace, relative = name.split(':', 1)
@@ -35,8 +35,8 @@ def validate_menu(root: Path):
             if provider['height'] != 208 or provider['ascent'] != 89:
                 raise ValueError(f'Неверное выравнивание меню: {name}')
             count += 1
-    if count != 12:
-        raise ValueError(f'Ожидалось 12 провайдеров меню в двух шрифтах, найдено {count}')
+    if count != 18:
+        raise ValueError(f'Ожидалось 18 провайдеров меню в двух шрифтах, найдено {count}')
     return count
 
 

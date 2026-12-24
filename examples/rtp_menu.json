@@ -1,0 +1,164 @@
+{
+  "rows": 6,
+  "font": "politmenu:main_menu",
+  "title": "",
+  "title_color": "white",
+  "slot_indexing": "zero_based",
+  "transparent_item": {
+    "material": "ECHO_SHARD",
+    "custom_model_data": 10004
+  },
+  "back": {
+    "slot": 8,
+    "material": "ECHO_SHARD",
+    "custom_model_data": 10002,
+    "commands": [
+      "[openguimenu] main"
+    ]
+  },
+  "zones": [
+    {
+      "id": "1",
+      "label": "Восточная Европа",
+      "command": "west_eu",
+      "slot": 14,
+      "marker": [
+        103,
+        126
+      ],
+      "slots": [
+        14,
+        15,
+        23
+      ]
+    },
+    {
+      "id": "2",
+      "label": "Западная Европа",
+      "command": "east_eu",
+      "slot": 13,
+      "marker": [
+        85,
+        126
+      ],
+      "slots": [
+        12,
+        13,
+        21,
+        22
+      ]
+    },
+    {
+      "id": "3",
+      "label": "Сибирь",
+      "command": "siberia",
+      "slot": 6,
+      "marker": [
+        125,
+        105
+      ],
+      "slots": [
+        5,
+        6,
+        7,
+        16,
+        17
+      ]
+    },
+    {
+      "id": "4",
+      "label": "Азия",
+      "command": "asia",
+      "slot": 33,
+      "marker": [
+        125,
+        148
+      ],
+      "slots": [
+        24,
+        25,
+        26,
+        32,
+        33,
+        34,
+        35
+      ]
+    },
+    {
+      "id": "5",
+      "label": "Африка",
+      "command": "africa",
+      "slot": 31,
+      "marker": [
+        89,
+        152
+      ],
+      "slots": [
+        30,
+        31,
+        39,
+        40,
+        41,
+        49
+      ]
+    },
+    {
+      "id": "6",
+      "label": "Австралия",
+      "command": "australia",
+      "slot": 43,
+      "marker": [
+        143,
+        170
+      ],
+      "slots": [
+        42,
+        43,
+        44,
+        51,
+        52,
+        53
+      ]
+    },
+    {
+      "id": "7",
+      "label": "Северная Америка",
+      "command": "north_america",
+      "slot": 10,
+      "marker": [
+        35,
+        126
+      ],
+      "slots": [
+        0,
+        1,
+        2,
+        9,
+        10,
+        11,
+        18,
+        19,
+        20,
+        29
+      ]
+    },
+    {
+      "id": "8",
+      "label": "Южная Америка",
+      "command": "south_america",
+      "slot": 38,
+      "marker": [
+        53,
+        170
+      ],
+      "slots": [
+        28,
+        37,
+        38,
+        46,
+        47,
+        48
+      ]
+    }
+  ]
+}

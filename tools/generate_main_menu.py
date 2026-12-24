@@ -344,14 +344,21 @@ def main():
     write_json(ROOT/'examples/mechanics_menu.json',dict(rows=6,font='politmenu:main_menu',
         title='\ue724\ue727\ue725\ue723',title_color='white',slot_indexing='zero_based',
         transparent_item=dict(material='ECHO_SHARD',custom_model_data=10004),buttons=mechanics_buttons,navigation=navigation_items))
+    from generate_rtp_menu import generate_rtp
+    generate_rtp(text)
+    from generate_warps_menu import generate_warps
+    generate_warps(text,panel,PALETTES,sprite)
+    from generate_links_menu import generate_links
+    link_providers=generate_links(text)
     providers=[{'type':'space','advances':{'\ue724':-8,'\ue725':-177}}]
-    for char,file in [('\ue727','mechanics_menu'),('\ue726','money_menu'),('\ue720','main_menu'),('\ue721','nav_money'),('\ue722','nav_main'),('\ue723','nav_mechanics')]:
+    for char,file in [('\ue72a','links_menu'),('\ue729','warps_menu'),('\ue728','rtp_menu'),('\ue727','mechanics_menu'),('\ue726','money_menu'),('\ue720','main_menu'),('\ue721','nav_money'),('\ue722','nav_main'),('\ue723','nav_mechanics')]:
         providers.append(dict(type='bitmap',file=f'politmenu:gui/{file}.png',ascent=89,height=208,chars=[char]))
+    providers.extend(link_providers)
     write_json(ROOT/'assets/politmenu/font/main_menu.json',dict(providers=providers))
     default_path=ROOT/'assets/minecraft/font/default.json'
     default=json.loads(default_path.read_text(encoding='utf-8'))
-    owned={'politmenu:gui/'+name+'.png' for name in ('main_menu','money_menu','mechanics_menu','nav_money','nav_main','nav_mechanics')}
-    default['providers']=[p for p in default['providers'] if p.get('file') not in owned and not
+    owned={'politmenu:gui/'+name+'.png' for name in ('links_menu','warps_menu','rtp_menu','main_menu','money_menu','mechanics_menu','nav_money','nav_main','nav_mechanics')}
+    default['providers']=[p for p in default['providers'] if p.get('file') not in owned and not p.get('file','').startswith('politmenu:gui/link_') and not
         (p.get('type')=='space' and '\ue724' in p.get('advances',{}))]
     default['providers']=providers+default['providers']
     write_json(default_path,default)

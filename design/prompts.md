@@ -27,3 +27,35 @@ Current mechanics atlas revision: six separated inventory icons for a trophy,
 small town building, crafting table, crossed swords, quest scroll, and folded
 world map; designed for a 20×20 pixel grid with broad shapes, few colors, and
 strong outlines. The generator adds the light keyline at the final pixel scale.
+
+## RTP world map
+
+Source: `rtp-world-map.png`, generated with the built-in imagegen tool.
+Prompt: Flat rectangular pixel art world map, aspect ratio 3:2, deep navy ocean.
+Recognizable real Earth continents: North America upper left, South America lower
+left, Greenland top, Europe upper center-right, Africa below Europe, Asia upper
+right, Australia lower right. No Antarctica. Classic Minecraft fantasy pixel art,
+stepped pale cyan coastlines, cream beaches, green grass, forests, golden Sahara,
+gray mountains and small wave marks. Low resolution appearance, limited palette,
+no blur, no perspective, no frame, text, labels, pins or UI. Resize to inventory
+scale with nearest-neighbor sampling. Pins are generated separately from one
+shared pixel sprite by `tools/generate_rtp_menu.py`.
+
+## Warp card icons
+
+Source: `warps-icons.png`, generated with built-in imagegen. Seven equal horizontal
+cells: End portal frame, crossed iron swords, purple/gold ender loot chest, paired
+PvP cages with red/blue banners, golden bell, ivory skull, gold trophy. Transparent
+background, isolated chunky pixel-art objects, dark outlines and ivory keylines,
+restrained shading, readable at inventory size, no labels, glow or particles.
+The generator trims each cell and reduces it to 14 or 20 logical pixels according
+to label height. Second-row card anchors are 18, 20, 23 and 25 for symmetry.
+
+## Warp globe icon
+
+Source: `warps-globe.png`, generated with built-in imagegen. Isolated round Earth
+globe, chunky 20×20 pixel-art appearance, deep blue ocean, green Eurasia and Africa,
+tan desert, white arctic ice, dark navy outline and ivory keyline. Transparent
+background, no pedestal, frame, text, glow or surrounding elements.
+Warp cards use solid palette fills without hatching. Icons are centered in the
+body beneath the label band; two-line cards use 12px icons to keep labels clear.
