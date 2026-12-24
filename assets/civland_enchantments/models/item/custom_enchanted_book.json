@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "civland_enchantments:item/custom_enchanted_book"
+  }
+}

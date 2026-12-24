@@ -2218,6 +2218,24 @@
       "chars": [
         "ⱅ"
       ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:icons/check.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:icons/cross.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        ""
+      ]
     }
   ]
 }
