@@ -1,0 +1,26 @@
+{
+  "parent": "minecraft:item/handheld",
+  "textures": {
+    "layer0": "minecraft:item/netherite_pickaxe"
+  },
+  "overrides": [
+    {
+      "predicate": {
+        "custom_model_data": 51001
+      },
+      "model": "minecraft:item/weapon/weapon_01"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 51002
+      },
+      "model": "minecraft:item/weapon/weapon_02"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 51003
+      },
+      "model": "minecraft:item/weapon/weapon_05"
+    }
+  ]
+}

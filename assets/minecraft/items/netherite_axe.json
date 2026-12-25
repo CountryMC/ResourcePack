@@ -1,0 +1,26 @@
+{
+  "model": {
+    "type": "minecraft:range_dispatch",
+    "property": "minecraft:custom_model_data",
+    "entries": [
+      {
+        "threshold": 51004,
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:item/weapon/weapon_04"
+        }
+      },
+      {
+        "threshold": 51005,
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:item/netherite_axe"
+        }
+      }
+    ],
+    "fallback": {
+      "type": "minecraft:model",
+      "model": "minecraft:item/netherite_axe"
+    }
+  }
+}

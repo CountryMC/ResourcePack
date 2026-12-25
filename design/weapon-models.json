@@ -1,0 +1,35 @@
+{
+  "spare": "minecraft:item/weapon/weapon_06",
+  "bindings": [
+    {
+      "material": "netherite_pickaxe",
+      "custom_model_data": 51001,
+      "model": "minecraft:item/weapon/weapon_01"
+    },
+    {
+      "material": "netherite_pickaxe",
+      "custom_model_data": 51002,
+      "model": "minecraft:item/weapon/weapon_02"
+    },
+    {
+      "material": "netherite_pickaxe",
+      "custom_model_data": 51003,
+      "model": "minecraft:item/weapon/weapon_05"
+    },
+    {
+      "material": "netherite_axe",
+      "custom_model_data": 51004,
+      "model": "minecraft:item/weapon/weapon_04"
+    },
+    {
+      "material": "netherite_shovel",
+      "custom_model_data": 51005,
+      "model": "minecraft:item/weapon/weapon_07"
+    },
+    {
+      "material": "netherite_hoe",
+      "custom_model_data": 51006,
+      "model": "minecraft:item/weapon/weapon_03"
+    }
+  ]
+}

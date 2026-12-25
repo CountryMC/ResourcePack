@@ -1,0 +1,40 @@
+{
+  "model": {
+    "type": "minecraft:range_dispatch",
+    "property": "minecraft:custom_model_data",
+    "entries": [
+      {
+        "threshold": 51001,
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:item/weapon/weapon_01"
+        }
+      },
+      {
+        "threshold": 51002,
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:item/weapon/weapon_02"
+        }
+      },
+      {
+        "threshold": 51003,
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:item/weapon/weapon_05"
+        }
+      },
+      {
+        "threshold": 51004,
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:item/netherite_pickaxe"
+        }
+      }
+    ],
+    "fallback": {
+      "type": "minecraft:model",
+      "model": "minecraft:item/netherite_pickaxe"
+    }
+  }
+}
