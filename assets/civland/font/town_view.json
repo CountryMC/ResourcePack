@@ -1390,6 +1390,16 @@
     },
     {
       "type": "bitmap",
+      "file": "civland:font/town_view_eco_history.png",
+      "height": 9,
+      "ascent": 7,
+      "chars": [
+        "\uf780",
+        "\uf781"
+      ]
+    },
+    {
+      "type": "bitmap",
       "file": "civland:font/town_view_eco_edit_tax.png",
       "height": 9,
       "ascent": 7,
@@ -4018,6 +4028,153 @@
       "ascent": 7,
       "chars": [
         "\uf60f"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "civland:font/town_view_hint_39_0.png",
+      "height": 9,
+      "ascent": 7,
+      "chars": [
+        "\ue775"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "civland:font/town_view_hint_39_1.png",
+      "height": 9,
+      "ascent": 7,
+      "chars": [
+        "\ue776"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "civland:font/town_view_hint_39_2.png",
+      "height": 9,
+      "ascent": 7,
+      "chars": [
+        "\ue777"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "civland:font/town_view_history_8_0.png",
+      "height": 9,
+      "ascent": 7,
+      "chars": [
+        "\uf800\uf80f",
+        "\uf801\uf810",
+        "\uf802\uf811",
+        "\uf803\uf812",
+        "\uf804\uf813",
+        "\uf805\uf814",
+        "\uf806\uf815",
+        "\uf807\uf816"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "civland:font/town_view_history_8_2.png",
+      "height": 9,
+      "ascent": 7,
+      "chars": [
+        "\uf81e\uf82d",
+        "\uf81f\uf82e",
+        "\uf820\uf82f",
+        "\uf821\uf830",
+        "\uf822\uf831",
+        "\uf823\uf832",
+        "\uf824\uf833",
+        "\uf825\uf834"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "civland:font/town_view_history_8_4.png",
+      "height": 9,
+      "ascent": 7,
+      "chars": [
+        "\uf83c\uf84b",
+        "\uf83d\uf84c",
+        "\uf83e\uf84d",
+        "\uf83f\uf84e",
+        "\uf840\uf84f",
+        "\uf841\uf850",
+        "\uf842\uf851",
+        "\uf843\uf852"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "civland:font/town_view_history_16_0.png",
+      "height": 9,
+      "ascent": 7,
+      "chars": [
+        "\uf808\uf817",
+        "\uf809\uf818",
+        "\uf80a\uf819",
+        "\uf80b\uf81a",
+        "\uf80c\uf81b",
+        "\uf80d\uf81c",
+        "\uf80e\uf81d"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "civland:font/town_view_history_16_2.png",
+      "height": 9,
+      "ascent": 7,
+      "chars": [
+        "\uf826\uf835",
+        "\uf827\uf836",
+        "\uf828\uf837",
+        "\uf829\uf838",
+        "\uf82a\uf839",
+        "\uf82b\uf83a",
+        "\uf82c\uf83b"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "civland:font/town_view_history_16_4.png",
+      "height": 9,
+      "ascent": 7,
+      "chars": [
+        "\uf844\uf853",
+        "\uf845\uf854",
+        "\uf846\uf855",
+        "\uf847\uf856",
+        "\uf848\uf857",
+        "\uf849\uf858",
+        "\uf84a\uf859"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "civland:font/town_view_history_direction_0.png",
+      "height": 14,
+      "ascent": 14,
+      "chars": [
+        "\uf860"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "civland:font/town_view_history_direction_1.png",
+      "height": 14,
+      "ascent": 14,
+      "chars": [
+        "\uf861"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "civland:font/town_view_history_direction_2.png",
+      "height": 14,
+      "ascent": 14,
+      "chars": [
+        "\uf862"
       ]
     },
     {

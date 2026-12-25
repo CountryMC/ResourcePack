@@ -105,6 +105,7 @@ for row in range(6):
 pages = [
     ('home',0xe000,0xe400,0,range(6)),
     ('eco',0xe600,0xe410,6,[1,2,3,4,5]),
+    ('history',0xf800,0xe410,39,[2]),
     ('levels',0xe100,0xe440,11,[1,2]),
     ('requirements',0xeb00,0xe440,13,[1,2]),
     ('missing',0xed00,0xe440,22,[1,2]),
@@ -142,6 +143,15 @@ for name,base,tabs,first,positions in pages:
         assert preview.crop((x,y,x+20,y+18)).tobytes()==glyphs[code+1].tobytes()
         centers.add(glyphs[code+1].tobytes())
 assert len(centers)==1
+for code in range(0xf860,0xf863):
+    assert glyphs[code].size==(28,28) and glyphs[code].getbbox()[2]==28, hex(code)
+economy=Image.open(root/'design/town-view-eco.png').convert('RGBA')
+# The optional button only replaces rows 8 and 9. Row 10 stays unchanged in-game.
+assert economy.crop((240,180,360,198)).tobytes()==glyphs[0xe600+2*15+2].tobytes(), 'History button spills into row 10'
+for line in range(2):
+    check_width(0xf780+line,60)
+    y=144+line*18
+    assert glyphs[0xf780+line].tobytes()==economy.crop((240,y,360,y+18)).tobytes()
 for start,n in ((0xeef0,8),(0xeff0,8),(0xe580,90),(0xe540,4),(0xe550,8),(0xe660,4),(0xe420,2)):
     for code in range(start,start+n):
         check_width(code,60)

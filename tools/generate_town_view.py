@@ -286,6 +286,10 @@ def export_page(name,tab_base,base):
 
 export_hints(6,[1,2,3,4,5])
 export_page('eco',0xe410,0xe600)
+# Optional button for residents with balance access.
+rect(121,78,179,90,'#10332f',3,'#267e70')
+text(150,83.5,'История',8,accent,True)
+providers.append(bitmap('eco_history',panel.crop((240,144,360,180)),['\uf780','\uf781']))
 # The base card keeps its caption for viewers without tax editing rights.
 rect(129,176,232,198,'#191d21')
 button(130,230,180,'Изменить налог')
@@ -622,6 +626,56 @@ for step in (6,7):
         parts.append(bitmap(f'choice_{step}_{start}',atlas,
                             [seq[k:k+10].ljust(10,chr(0)) for k in range(0,len(seq),10)],14,12))
     (fonts/f'town_choice_{step}.json').write_text(json.dumps(dict(providers=parts),indent=2),'utf8')
+
+
+panel=Image.new('RGBA',(720,414))
+draw=ImageDraw.Draw(panel)
+header(1)
+rect(5,76,355,202,'#191d21',4,'#2b3137')
+button(130,230,180,'Назад',True)
+for i in range(5):
+    y=90+18*i
+    if i:
+        rect(16,y,344,y+0.5,'#2b333b')
+export_hints(39,[2])
+export_page('history',None,0xf800)
+
+# Each transparent icon is drawn from the second strip, seven pixels above its origin.
+directions=[]
+for i,(bg,fg) in enumerate([('#39282b','#f49a94'),('#283039',muted),('#17372f','#66d8b8')]):
+    badge=Image.new('RGBA',(28,28))
+    pen=ImageDraw.Draw(badge)
+    pen.rounded_rectangle((2,2,25,25),7,fill=bg)
+    if i==1:
+        pen.rectangle((8,13,19,15),fill=fg)
+    else:
+        pen.line((9,18,18,9),fill=fg,width=3)
+        pen.rectangle((9,8,19,10),fill=fg)
+        pen.rectangle((17,8,19,18),fill=fg)
+        if i==2:
+            badge=badge.transpose(Image.Transpose.ROTATE_180)
+    badge.putpixel((27,0),(255,255,255,1))
+    directions.append(badge)
+    providers.append(bitmap(f'history_direction_{i}',badge,[chr(0xf860+i)],14,14))
+
+preview_header()
+panel.alpha_composite(badges[13],(24,162))
+value(28,81,'История баланса',7)
+right_value(330,81,'Стр. 1',5,muted)
+for i,(label,stamp,delta) in enumerate([
+        ('Присоединение территории','25.12 22:20','-1.178'),
+        ('Присоединение территории','25.12 22:20','-1.166'),
+        ('Пополнение казны','25.12 22:19','+500.00'),
+        ('Присоединение территории','25.12 22:19','-1.14'),
+        ('Присоединение территории','25.12 21:17','-1.128')]):
+    y=90+18*i
+    value(17,y+4,stamp,5,'#a2afbb')
+    income=delta.startswith('+')
+    panel.alpha_composite(directions[2 if income else 0],(166,2*y+4))
+    value(103,y+4,label,6,'#e0e6eb')
+    right_value(343,y+4,delta,6,'#66d8b8' if income else '#f49a94')
+button(250,350,180,'Следующая')
+panel.save(root/'design/town-view-history.png')
 
 
 def nested_header():
