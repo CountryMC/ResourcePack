@@ -1,0 +1,15 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "civland:item/town_return"
+  },
+  "display": {
+    "gui": {
+      "scale": [
+        3,
+        3,
+        1
+      ]
+    }
+  }
+}
