@@ -1,6 +1,15 @@
 {
   "providers": [
     {
+      "type": "bitmap",
+      "file": "minecraft:icons/pointer.png",
+      "ascent": 9,
+      "height": 9,
+      "chars": [
+        ""
+      ]
+    },
+    {
       "type": "space",
       "advances": {
         "": -8,
@@ -2235,6 +2244,33 @@
       "height": 9,
       "chars": [
         ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:icons/notice_red.png",
+      "ascent": 10,
+      "height": 12,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:icons/notice_orange.png",
+      "ascent": 10,
+      "height": 12,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:icons/notice_blue.png",
+      "ascent": 10,
+      "height": 12,
+      "chars": [
+        ""
       ]
     }
   ]
