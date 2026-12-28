@@ -845,8 +845,8 @@
     {
       "type": "bitmap",
       "file": "minecraft:icons/mayor.png",
-      "ascent": 8,
-      "height": 9,
+      "ascent": 9,
+      "height": 10,
       "chars": [
         "★"
       ]
@@ -854,8 +854,8 @@
     {
       "type": "bitmap",
       "file": "minecraft:icons/co-mayor.png",
-      "ascent": 8,
-      "height": 9,
+      "ascent": 9,
+      "height": 10,
       "chars": [
         "☆"
       ]
@@ -2280,6 +2280,15 @@
       "height": 12,
       "chars": [
         ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:icons/trophy.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        ""
       ]
     }
   ]
