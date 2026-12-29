@@ -1,0 +1,338 @@
+#  A DeluxeMenus advanced configuration guide
+#=========================================================
+menu_title: '&0&lДонат &7► &0/donate'
+open_command: donate
+register_command: true
+size: 54
+items:
+  'graf':
+    material: ECHO_SHARD
+    model_data: 10102
+    slot: 12
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    display_name: ' &8[&fⒼ&8] &#ffe3feГраф'
+    lore:
+      - '  &#ffe3fe➥ &#edededЦена: &#ffe3fe49 рублей &#edededна 30 дней'
+      - ''
+      - ' &#ffe3fe&lКоманды:'
+      - ' &#ffe3fe◈ &#edededВремя до конца привилегии - &#ffe3fe/privtime'
+      - ' &#ffe3fe◈ &#edededУникальный набор - &#ffe3fe/kit Граф &#ededed(кд 4 дня)'
+      - ' &#ffe3fe◈ &#edededОткрыть ткацкий станок - &#ffe3fe/loom'
+      - ' &#ffe3fe◈ &#edededПоджеч себя - &#ffe3fe/burn'
+      - ''
+      - ' &#ffe3fe➪ &7&o&nПокупка на сайте&r &f- &#ffe3feᴄᴏᴜɴᴛʀʏᴍᴄ.ɴᴇᴛ'
+      - ' &#ffe3fe➪ &7&o&nКЛИК&r &f- &#ffe3feпосмотреть набор'
+    left_click_commands:
+      - '[player] kitpreview graf'
+    right_click_commands:
+      - '[player] kitpreview graf'
+  'customp':
+    material: ECHO_SHARD
+    model_data: 10108
+    slot: 13
+    display_name: ' &8[&fⓅ&8] &bКастомная привилегия'
+  'vicont':
+    material: ECHO_SHARD
+    model_data: 10103
+    slot: 14
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    display_name: ' &8[&fⓋ&8] &#ffef42Виконт'
+    lore:
+      - '  &#ffef42➥ &#edededЦена: &#ffef4299 рублей &#edededна 30 дней'
+      - ''
+      - ' &#ffef42&lКоманды:'
+      - ' &#ffef42◈ &#edededВремя до конца привилегии - &#ffef42/privtime'
+      - ' &#ffef42◈ &#edededУникальный набор - &#ffef42/kit Виконт &#ededed(кд 4 дня)'
+      - ' &#ffef42◈ &#edededОткрыть верстак - &#ffef42/workbench'
+      - ' &#ffef42◈ &#edededПотушить себя - &#ffef42/ext'
+      - ''
+      - ' &#ffef42&lДоп. Возможности:'
+      - ' &#ffef42▫ &#edededВсе возможности предыдущего ранга'
+      - ' &#ffef42▫ &#edededСлотов на аукционе: &#ffef423'
+      - ''
+      - ' &#ffef42➪ &7&o&nПокупка на сайте&r &f- &#ffef42ᴄᴏᴜɴᴛʀʏᴍᴄ.ɴᴇᴛ'
+      - ' &#ffef42➪ &7&o&nКЛИК&r &f- &#ffef42посмотреть набор'
+    left_click_commands:
+      - '[player] kitpreview vicont'
+    right_click_commands:
+      - '[player] kitpreview vicont'
+  'baron':
+    material: ECHO_SHARD
+    model_data: 10104
+    slot: 20
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    display_name: ' &8[&fⒷ&8] &#42f55aБарон'
+    lore:
+      - '  &#42f55a➥ &#edededЦена: &#42f55a199 рублей &#edededна 30 дней'
+      - ''
+      - ' &#42f55a&lКоманды:'
+      - ' &#42f55a◈ &#edededВремя до конца привилегии - &#42f55a/privtime'
+      - ' &#42f55a◈ &#edededУникальный набор - &#42f55a/kit Барон &#ededed(кд 4 дня)'
+      - ' &#42f55a◈ &#edededВосполнить голод - &#42f55a/feed'
+      - ' &#42f55a◈ &#edededОткрыть точильный камень - &#42f55a/grindstone'
+      - ' &#42f55a◈ &#edededУстановить личное время суток - &#42f55a/ptime'
+      - ' &#42f55a◈ &#edededУстановить личную погоду - &#42f55a/pweather'
+      - ' &#42f55a◈ &#edededСовершить самоубийство - &#42f55a/suicide'
+      - ' &#42f55a◈ &#edededОчистить инвентарь - &#42f55a/clear'
+      - ' &#42f55a◈ &#edededВиртуальная мусорка - &#42f55a/dispose'
+      - ''
+      - ' &#42f55a&lДоп. Возможности:'
+      - ' &#42f55a▫ &#edededВсе возможности предыдущего ранга'
+      - ' &#42f55a▫ &#edededСлотов на аукционе: &#42f55a4'
+      - ' &#42f55a▫ &#edededЛимит заказов в /order: &#42f55a2'
+      - ' &#42f55a▫ &#edededПерезарядка некоторых команд меньше чем у предыдущего ранга'
+      - ''
+      - ' &#42f55a➪ &7&o&nПокупка на сайте&r &f- &#42f55aᴄᴏᴜɴᴛʀʏᴍᴄ.ɴᴇᴛ'
+      - ' &#42f55a➪ &7&o&nКЛИК&r &f- &#42f55aпосмотреть набор'
+    left_click_commands:
+      - '[player] kitpreview baron'
+    right_click_commands:
+      - '[player] kitpreview baron'
+  'lord':
+    material: ECHO_SHARD
+    model_data: 10105
+    slot: 21
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    display_name: ' &8[&fⓁ&8] &#42f5ceЛорд'
+    lore:
+      - '  &#42f5ce➥ &#edededЦена: &#42f5ce299 рублей &#edededна 30 дней'
+      - ''
+      - ' &#42f5ce&lКоманды:'
+      - ' &#42f5ce◈ &#edededВремя до конца привилегии - &#42f5ce/privtime'
+      - ' &#42f5ce◈ &#edededУникальный набор - &#42f5ce/kit Лорд &#ededed(кд 5 дней)'
+      - ' &#42f5ce◈ &#edededРежим АФК в котором тебя нельзя убить - &#42f5ce/afk'
+      - ' &#42f5ce◈ &#edededВылечиться - &#42f5ce/heal'
+      - ' &#42f5ce◈ &#edededМеню точек дома - &#42f5ce/home'
+      - ' &#42f5ce◈ &#edededУстановить точку дома - &#42f5ce/sethome'
+      - ' &#42f5ce◈ &#edededУдалить точку дома - &#42f5ce/delhome'
+      - ' &#42f5ce◈ &#edededВернуться на предыдущее место телепорта - &#42f5ce/back'
+      - ' &#42f5ce◈ &#edededНадеть любой предмет на голову - &#42f5ce/hat'
+      - ' &#42f5ce◈ &#edededИзменить название предмета - &#42f5ce/itemname'
+      - ' &#42f5ce◈ &#edededУстановить себе голод - &#42f5ce/hunger'
+      - ''
+      - ' &#42f5ce&lДоп. Возможности:'
+      - ' &#42f5ce▫ &#edededВсе возможности предыдущего ранга'
+      - ' &#42f5ce▫ &#edededСлотов на аукционе: &#42f5ce6'
+      - ' &#42f5ce▫ &#edededЛимит заказов в /order: &#42f5ce3'
+      - ' &#42f5ce▫ &#edededТочек дома: &#42f5ce2'
+      - ' &#42f5ce▫ &#edededИспользования разных цветов в чате(/help chat)'
+      - ' &#42f5ce▫ &#edededПерезарядка некоторых команд меньше чем у предыдущего ранга'
+      - ''
+      - ' &#42f5ce➪ &7&o&nПокупка на сайте&r &f- &#42f5ceᴄᴏᴜɴᴛʀʏᴍᴄ.ɴᴇᴛ'
+      - ' &#42f5ce➪ &7&o&nКЛИК&r &f- &#42f5ceпосмотреть набор'
+    left_click_commands:
+      - '[player] kitpreview lord'
+    right_click_commands:
+      - '[player] kitpreview lord'
+  'knyaz':
+    material: ECHO_SHARD
+    model_data: 10107
+    slot: 22
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    display_name: ' &8[&fⓀ&8] &#7e42f5Князь'
+    lore:
+      - '  &#7e42f5➥ &#edededЦена: &#7e42f5479 рублей &#edededна 30 дней'
+      - ''
+      - ' &#7e42f5&lКоманды:'
+      - ' &#7e42f5◈ &#edededВремя до конца привилегии - &#7e42f5/privtime'
+      - ' &#7e42f5◈ &#edededУникальный набор - &#7e42f5/kit Князь &#ededed(кд 6 дней)'
+      - ' &#7e42f5◈ &#edededРюкзак - &#7e42f5/backpack &#ededed(предметы не выпадают после смерти)'
+      - ' &#7e42f5◈ &#edededТелепорт к другому игроку - &#7e42f5/tpa'
+      - ' &#7e42f5◈ &#edededПочинить предмет в руке - &#7e42f5/repair hand'
+      - ' &#7e42f5◈ &#edededПосмотреть кто рядом - &#7e42f5/near'
+      - ''
+      - ' &#7e42f5&lДоп. Возможности:'
+      - ' &#7e42f5▫ &#edededВсе возможности предыдущего ранга'
+      - ' &#7e42f5▫ &#edededСлотов на аукционе: &#7e42f58'
+      - ' &#7e42f5▫ &#edededЛимит заказов в /order: &#7e42f55'
+      - ' &#7e42f5▫ &#edededТочек дома: &#7e42f54'
+      - ' &#7e42f5▫ &#edededСлотов в рюкзаке: &#7e42f527'
+      - ' &#7e42f5▫ &#edededНет КД на чат'
+      - ' &#7e42f5▫ &#edededПерезарядка некоторых команд меньше чем у предыдущего ранга'
+      - ''
+      - ' &#7e42f5➪ &7&o&nПокупка на сайте&r &f- &#7e42f5ᴄᴏᴜɴᴛʀʏᴍᴄ.ɴᴇᴛ'
+      - ' &#7e42f5➪ &7&o&nКЛИК&r &f- &#7e42f5посмотреть набор'
+    left_click_commands:
+      - '[player] kitpreview knyaz'
+    right_click_commands:
+      - '[player] kitpreview knyaz'
+  'tsar':
+    material: ECHO_SHARD
+    model_data: 10106
+    slot: 23
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    display_name: ' &8[&fⒸ&8] &#f59c42Царь'
+    lore:
+      - '  &#f59c42➥ &#edededЦена: &#f59c42899 рублей &#edededна 30 дней'
+      - ''
+      - ' &#f59c42&lКоманды:'
+      - ' &#f59c42◈ &#edededВремя до конца привилегии - &#f59c42/privtime'
+      - ' &#f59c42◈ &#edededУникальный набор - &#f59c42/kit Царь &#ededed(кд 7 дней)'
+      - ' &#f59c42◈ &#edededЗапрос на телепорт игрока к себе - &#f59c42/tpahere'
+      - ' &#f59c42◈ &#edededОткрыть наковальню - &#f59c42/anvil'
+      - ' &#f59c42◈ &#edededПустить луч частиц - &#f59c42/point <частица>'
+      - ' &#f59c42◈ &#edededПокрасить кож. броню - &#f59c42/dye <цвет>'
+      - ''
+      - ' &#f59c42&lДоп. Возможности:'
+      - ' &#f59c42▫ &#edededВсе возможности предыдущего ранга'
+      - ' &#f59c42▫ &#edededСлотов на аукционе: &#f59c4214'
+      - ' &#f59c42▫ &#edededЛимит заказов в /order: &#f59c4210'
+      - ' &#f59c42▫ &#edededТочек дома: &#f59c426'
+      - ' &#f59c42▫ &#edededСлотов в рюкзаке: &#f59c4236'
+      - ' &#f59c42▫ &#edededНет ограничений на глобальный чат(КАПС и возможность писать без города)'
+      - ' &#f59c42▫ &#edededНет КД на чат'
+      - ' &#f59c42▫ &#edededПерезарядка некоторых команд меньше чем у предыдущего ранга'
+      - ''
+      - ' &#f59c42➪ &7&o&nПокупка на сайте&r &f- &#f59c42ᴄᴏᴜɴᴛʀʏᴍᴄ.ɴᴇᴛ'
+      - ' &#f59c42➪ &7&o&nКЛИК&r &f- &#f59c42посмотреть набор'
+    left_click_commands:
+      - '[player] kitpreview tsar'
+    right_click_commands:
+      - '[player] kitpreview tsar'
+  'imperor':
+    material: ECHO_SHARD
+    model_data: 10101
+    slot: 24
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    display_name: ' &8[&fⒾ&8]  &#f54260Император'
+    lore:
+      - '  &#f54260➥ &#edededЦена: &#f542601349 рублей &#edededна 30 дней'
+      - ''
+      - ' &#f54260&lКоманды:'
+      - ' &#f54260◈ &#edededВремя до конца привилегии - &#f54260/privtime'
+      - ' &#f54260◈ &#edededУникальные набор - &#f54260/kit Император &#ededed(кд 7 дней)'
+      - ' &#f54260◈ &#edededОтсортировать рюкзак - &#f54260/backpack sort'
+      - ' &#f54260◈ &#edededОчистить рюкзак - &#f54260/backpack clean'
+      - ' &#f54260◈ &#edededКоординаты игрока - &#f54260/pos <игрок>'
+      - ' &#f54260◈ &#edededПоследнее время игры игрока - &#f54260/seen <игрок>'
+      - ' &#f54260◈ &#edededПочинить всё в инвентаре - &#f54260/repair all'
+      - ' &#f54260◈ &#edededВремя последнего онлайна игроков - &#f54260/lastonline'
+      - ''
+      - ' &#f54260&lДоп. Возможности:'
+      - ' &#f54260▫ &#edededВсе возможности предыдущего ранга'
+      - ' &#f54260▫ &#edededСлотов на аукционе: &#f5426024'
+      - ' &#f54260▫ &#edededЛимит заказов в /order: &#f5426015'
+      - ' &#f54260▫ &#edededТочек дома: &#f5426010'
+      - ' &#f54260▫ &#edededСлотов в рюкзаке: &#f5426046'
+      - ' &#f54260▫ &#edededНет ограничений на глобальный чат(КАПС и возможность писать без города)'
+      - ' &#f54260▫ &#edededНет КД на чат'
+      - ' &#f54260▫ &#edededПерезарядка некоторых команд меньше чем у предыдущего ранга'
+      - ''
+      - ' &#f54260➪ &7&o&nПокупка на сайте&r &f- &#f54260ᴄᴏᴜɴᴛʀʏᴍᴄ.ɴᴇᴛ'
+      - ' &#f54260➪ &7&o&nКЛИК&r &f- &#f54260посмотреть набор'
+    left_click_commands:
+      - '[openmenu] kits'
+    right_click_commands:
+      - '[openmenu] kits'
+
+  'cases':
+    material: hdb-65547
+    slot: 29
+    display_name: ' &#42f5ce► &#e0fff9Кейсы'
+    lore:
+      - ''
+      - ' &#42f5ce› &#e0fff9Посмотреть все существующие кейсы'
+      - ''
+      - ' &#e0fff9➪ &7&o&nПокупать тут&r &#e0fff9- &#42f5ceᴄᴏᴜɴᴛʀʏᴍᴄ.ɴᴇᴛ'
+      - ' &#e0fff9➪ &7&o&nКЛИК&r &#e0fff9- &#e0fff9посмотреть кейсы'
+    left_click_commands:
+      - '[openmenu] cases'
+    right_click_commands:
+      - '[openmenu] cases'
+  'donate-shop':
+    material: hdb-31990
+    slot: 39
+    display_name: ' &#42f5ce► &#e0fff9Донат-магазин'
+    lore:
+      - ''
+      - ' &#42f5ce› &#e0fff9Посмотреть товары'
+      - ''
+      - ' &#e0fff9➪ &7&o&nПокупать тут&r &#e0fff9- &#42f5ceᴄᴏᴜɴᴛʀʏᴍᴄ.ɴᴇᴛ'
+      - ' &#e0fff9➪ &7&o&nКЛИК&r &#e0fff9- &#e0fff9посмотреть товары'
+    left_click_commands:
+      - '[openmenu] kantrishop'
+    right_click_commands:
+      - '[openmenu] kantrishop'
+  'levels':
+    material: hdb-71806
+    slot: 33
+    display_name: ' &#42f5ce► &#e0fff9Уровни города'
+    lore:
+      - ''
+      - ' &#42f5ce› &#e0fff9Ресурсы для &#42f5ce1 уровня &#e0fff9- &#f59c42108 рублей'
+      - ' &#42f5ce› &#42f5ce2 уровень &#e0fff9города - &#f59c42350 рублей'
+      - ' &#42f5ce› &#42f5ce3 уровень &#e0fff9города - &#f59c42650 рублей'
+      - ' &#42f5ce› &#42f5ce4 уровень &#e0fff9города - &#f59c42950 рублей'
+      - ' &#42f5ce› &#42f5ce5 уровень &#e0fff9города - &#f59c421350 рублей'
+      - ' &#42f5ce› &#42f5ce6 уровень &#e0fff9города - &#f59c421850 рублей'
+      - ' &#42f5ce› &#42f5ce7 уровень &#e0fff9города - &#f59c422500 рублей'
+      - ' &#42f5ce› &#42f5ce8 уровень &#e0fff9города - &#f59c423700 рублей'
+      - ''
+      - ' &#e0fff9➪ &7&o&nПокупать тут&r &#e0fff9- &#42f5ceᴄᴏᴜɴᴛʀʏᴍᴄ.ɴᴇᴛ'
+  'kits':
+    material: hdb-52263
+    slot: 41
+    display_name: ' &#42f5ce► &#e0fff9Наборы'
+    lore:
+      - ''
+      - ' &#42f5ce› &#e0fff9Посмотреть все существующие наборы'
+      - ''
+      - ' &#e0fff9➪ &7&o&nПокупать тут&r &#e0fff9- &#42f5ceᴄᴏᴜɴᴛʀʏᴍᴄ.ɴᴇᴛ'
+      - ' &#e0fff9➪ &7&o&nКЛИК&r &#e0fff9- &#e0fff9посмотреть наборы'
+    left_click_commands:
+      - '[openmenu] kits'
+    right_click_commands:
+      - '[openmenu] kits'
+  'filler_item_white':
+    material: WHITE_STAINED_GLASS_PANE
+    display_name: ' '
+    slots:
+      - 0
+      - 1
+      - 7
+      - 8
+      - 9
+      - 17
+      - 36
+      - 44
+      - 45
+      - 46
+      - 52
+      - 53
+  'filler_item_gray':
+    material: GRAY_STAINED_GLASS_PANE
+    display_name: ' '
+    slots:
+      - 2
+      - 3
+      - 4
+      - 5
+      - 6
+      - 18
+      - 26
+      - 27
+      - 35
+      - 51
+      - 50
+      - 48
+      - 47
+  'back':
+    material: spectral_arrow
+    slot: 49
+    display_name: '&f&l⤺ &7Назад'
+    left_click_commands:
+      - '[openmenu] main'

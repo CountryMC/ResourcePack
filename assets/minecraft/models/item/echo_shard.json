@@ -33,6 +33,60 @@
         "custom_model_data": 10005
       },
       "model": "minecraft:item/echo_shard"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 10101
+      },
+      "model": "politmenu:item/privileges/imperor"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 10102
+      },
+      "model": "politmenu:item/privileges/graf"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 10103
+      },
+      "model": "politmenu:item/privileges/vicont"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 10104
+      },
+      "model": "politmenu:item/privileges/baron"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 10105
+      },
+      "model": "politmenu:item/privileges/lord"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 10106
+      },
+      "model": "politmenu:item/privileges/tsar"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 10107
+      },
+      "model": "politmenu:item/privileges/knyaz"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 10108
+      },
+      "model": "politmenu:item/privileges/customp"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 10109
+      },
+      "model": "minecraft:item/echo_shard"
     }
   ]
 }

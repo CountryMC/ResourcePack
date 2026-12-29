@@ -2348,8 +2348,8 @@
     {
       "type": "bitmap",
       "file": "minecraft:icons/notice_red.png",
-      "ascent": 10,
-      "height": 12,
+      "ascent": 8,
+      "height": 9,
       "chars": [
         "Ꮄ"
       ]
@@ -2357,8 +2357,8 @@
     {
       "type": "bitmap",
       "file": "minecraft:icons/notice_orange.png",
-      "ascent": 10,
-      "height": 12,
+      "ascent": 8,
+      "height": 9,
       "chars": [
         "Ꮅ"
       ]
@@ -2375,8 +2375,8 @@
     {
       "type": "bitmap",
       "file": "minecraft:icons/notice_green.png",
-      "ascent": 10,
-      "height": 12,
+      "ascent": 8,
+      "height": 9,
       "chars": [
         "Ꮆ"
       ]
@@ -2393,8 +2393,8 @@
     {
       "type": "bitmap",
       "file": "minecraft:icons/notice_question.png",
-      "ascent": 10,
-      "height": 12,
+      "ascent": 8,
+      "height": 9,
       "chars": [
         "Ꮇ"
       ]
@@ -2402,8 +2402,8 @@
     {
       "type": "bitmap",
       "file": "minecraft:icons/notice_blue.png",
-      "ascent": 10,
-      "height": 12,
+      "ascent": 8,
+      "height": 9,
       "chars": [
         "Ꮈ"
       ]
