@@ -1,0 +1,5 @@
+{
+  "extra_pixels": 0,
+  "dark_channel_limit": 110,
+  "icons": ["nick", "coin", "balance", "city", "gos"]
+}

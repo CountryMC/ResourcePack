@@ -11,6 +11,7 @@ venv/
 /dist/
 /previews/
 /build/
+/output/
 
 # Editor and OS files
 .vscode/

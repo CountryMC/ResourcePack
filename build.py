@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 """Сборка ресурспака в dist/resource-pack.zip без внешних зависимостей."""
 
+import argparse
 import json
 from pathlib import Path
 from shutil import copy2
@@ -10,6 +11,10 @@ from tools.validate_menu import validate_menu
 
 
 def main():
+    parser = argparse.ArgumentParser(description="Build the resource-pack archive.")
+    parser.add_argument("--no-copy", action="store_true",
+                        help="Build only; skip copying into Minecraft/resourcepacks.")
+    args = parser.parse_args()
     root = Path(__file__).resolve().parent
     validate_menu(root)
     metadata = json.loads((root / "pack.mcmeta").read_text(encoding="utf-8"))
@@ -37,6 +42,8 @@ def main():
         for path in files:
             archive.write(path, arcname=path.relative_to(root).as_posix())
     print(f"Готово: {output} ({len(files)} файлов, {output.stat().st_size:,} байт)")
+    if args.no_copy:
+        return
     resourcepacks = Path("/home/azzztec/Minecraft/resourcepacks")
     resourcepacks.mkdir(parents=True, exist_ok=True)
     destination = resourcepacks / output.name

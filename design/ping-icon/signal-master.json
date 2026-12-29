@@ -1,0 +1,14 @@
+{
+  "logical_size": [8, 8],
+  "export_scale": 2,
+  "bars": [
+    [0, 6, 1, 7],
+    [3, 4, 4, 7],
+    [6, 2, 7, 7]
+  ],
+  "colors": {
+    "face": "#46DC7B",
+    "right": "#24AD5F",
+    "highlight": "#96F4B2"
+  }
+}
