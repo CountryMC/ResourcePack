@@ -2,8 +2,14 @@
   "pack": {
     "pack_format": 15,
     "min_format": 15,
-    "max_format": 32767,
-    "supported_formats": [15, 32767],
+    "max_format": [
+      104,
+      0
+    ],
+    "supported_formats": [
+      15,
+      104
+    ],
     "description": "§a§lРазработано countrymc.net"
   },
   "overlays": {
@@ -19,48 +25,70 @@
       },
       {
         "min_format": 36,
-        "max_format": 32767,
+        "max_format": 104,
         "formats": {
           "min_inclusive": 36,
-          "max_inclusive": 32767
+          "max_inclusive": 104
         },
         "directory": "modelengine_1_21_2"
       },
       {
         "min_format": 55,
-        "max_format": 32767,
+        "max_format": 104,
         "formats": {
           "min_inclusive": 55,
-          "max_inclusive": 32767
+          "max_inclusive": 104
         },
         "directory": "modelengine_1_21_5"
       },
       {
         "min_format": 63,
-        "max_format": 32767,
+        "max_format": 104,
         "formats": {
           "min_inclusive": 63,
-          "max_inclusive": 32767
+          "max_inclusive": 104
         },
         "directory": "modelengine_1_21_6"
       },
       {
         "min_format": 84,
-        "max_format": 32767,
+        "max_format": 104,
         "formats": {
           "min_inclusive": 84,
-          "max_inclusive": 32767
+          "max_inclusive": 104
         },
         "directory": "modelengine_26_1"
       },
       {
         "min_format": 88,
-        "max_format": 32767,
+        "max_format": 104,
         "formats": {
           "min_inclusive": 88,
-          "max_inclusive": 32767
+          "max_inclusive": 104
         },
         "directory": "modelengine_26_2"
+      },
+      {
+        "min_format": [
+          97,
+          1
+        ],
+        "max_format": [
+          104,
+          0
+        ],
+        "directory": "modelengine_26_3"
+      },
+      {
+        "min_format": [
+          104,
+          0
+        ],
+        "max_format": [
+          104,
+          0
+        ],
+        "directory": "modelengine_26_4"
       }
     ]
   },

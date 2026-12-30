@@ -1,5 +1,41 @@
 # Сборка ресурспака
 
+## Minecraft 26.3 and 26.4
+
+The Telegram pack update adds 51 `veloria` item definitions, their 51 models,
+and two textures. Existing menu assets and integration IDs are preserved.
+
+Build the combined pack or standalone release archives without installing them:
+
+```sh
+python3 tools/generate_compatibility.py
+python3 tools/validate_menu.py
+python3 tools/validate_compatibility.py
+python3 build.py --no-copy
+python3 build.py --target 26.3 --no-copy
+python3 build.py --target 26.4 --no-copy
+```
+
+Outputs are `dist/test.zip`, `dist/resource-pack-26.3.zip`, and
+`dist/resource-pack-26.4.zip`. The standalone archives flatten the applicable
+overlays in manifest order and declare only their target release format.
+Omitting `--no-copy` also copies the resulting ZIP into the local Minecraft
+`resourcepacks` directory.
+
+The release resource formats are **97.1** for
+[26.3](https://www.minecraft.net/en-us/article/minecraft-java-edition-26-3)
+and **104.0** for
+[26.4](https://www.minecraft.net/en-us/article/minecraft-java-edition-26-4).
+The combined manifest retains the existing legacy format range and caps support
+at 104.0. Its new ModelEngine overlays use release-specific shader interfaces,
+explicit varying locations, ShaderC includes, and each release's OIT/fog path.
+See [compatibility source notes](design/compatibility/README.md).
+
+Archive validation and shader compilation do not establish in-game rendering
+compatibility. Verify menus and animated ModelEngine entities in both target
+clients, including OpenGL/Vulkan and Improved Transparency settings, before
+deploying the pack to a server.
+
 Требуется Python 3, дополнительные зависимости не нужны.
 
 ```sh
